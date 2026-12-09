@@ -1,0 +1,3556 @@
+{
+ "categories": [
+  {
+   "name": "Women's Co-ord Sets",
+   "slug": "womens-co-ord-sets",
+   "kind": "LADIES",
+   "description": "Two-piece shirt and pant sets in fun prints and solid colours. Free size, soft and comfortable.",
+   "sortOrder": 10
+  },
+  {
+   "name": "Women's Pants & Trousers",
+   "slug": "womens-pants-trousers",
+   "kind": "LADIES",
+   "description": "Cargo, denim, printed and embroidered pants for everyday wear. Free size.",
+   "sortOrder": 11
+  },
+  {
+   "name": "Towel Sets - 2 Piece",
+   "slug": "towel-sets-2-piece",
+   "kind": "HOME",
+   "description": "Soft, absorbent 2-piece cotton towel sets with elegant borders.",
+   "sortOrder": 12
+  },
+  {
+   "name": "Towel Sets - 5 Piece",
+   "slug": "towel-sets-5-piece",
+   "kind": "HOME",
+   "description": "Complete 5-piece cotton towel sets for the whole family.",
+   "sortOrder": 13
+  },
+  {
+   "name": "Cushion Covers - Velvet & Embroidered",
+   "slug": "cushion-covers-velvet-embroidered",
+   "kind": "HOME",
+   "description": "Velvet, gold foil, embroidered and printed cushion covers for your sofa.",
+   "sortOrder": 14
+  },
+  {
+   "name": "Cushion Covers - Plush & Faux Fur",
+   "slug": "cushion-covers-plush-faux-fur",
+   "kind": "HOME",
+   "description": "Super-soft plush and faux fur cushion covers in textured designs.",
+   "sortOrder": 15
+  },
+  {
+   "name": "Curtains",
+   "slug": "curtains",
+   "kind": "HOME",
+   "description": "Ready-made printed, ombre and embroidered velvet curtains.",
+   "sortOrder": 16
+  },
+  {
+   "name": "Curtain & Upholstery Fabric",
+   "slug": "curtain-upholstery-fabric",
+   "kind": "HOME",
+   "description": "Velvet and printed fabric by the metre for curtains, sofas and cushions.",
+   "sortOrder": 17
+  },
+  {
+   "name": "Shower Curtains",
+   "slug": "shower-curtains",
+   "kind": "HOME",
+   "description": "Printed shower curtains to brighten your bathroom.",
+   "sortOrder": 18
+  }
+ ],
+ "products": [
+  {
+   "sku": "CS-001",
+   "category": "womens-co-ord-sets",
+   "name": "Abstract Line Print Co-ord Set",
+   "description": "Relaxed shirt in a modern abstract line print, paired with a comfy cargo pant. An easy, stylish set for daily wear, college or outings.\n\nFree size. Shirt chest 22\", length 32\"; pant length 38\".",
+   "fabric": null,
+   "attributes": {
+    "pieces": "2-piece (shirt + pant)",
+    "stitching": "Stitched"
+   },
+   "variants": [
+    {
+     "size": "Free Size",
+     "color": "Grey with Black Pant",
+     "stock": 10
+    },
+    {
+     "size": "Free Size",
+     "color": "Grey with White Pant",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cs-001-1.jpg",
+    "cs-001-2.jpg",
+    "cs-001-3.jpg"
+   ]
+  },
+  {
+   "sku": "CS-002",
+   "category": "womens-co-ord-sets",
+   "name": "Candy Cane Print Co-ord Set",
+   "description": "Fun candy-cane print shirt with matching cargo pant. A cheerful winter-season set that is soft and comfortable all day.\n\nFree size. Shirt chest 22\", length 32\"; pant length 38\".",
+   "fabric": null,
+   "attributes": {
+    "pieces": "2-piece (shirt + pant)",
+    "stitching": "Stitched"
+   },
+   "variants": [
+    {
+     "size": "Free Size",
+     "color": "Red/White",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cs-002-1.jpg",
+    "cs-002-2.jpg",
+    "cs-002-3.jpg"
+   ]
+  },
+  {
+   "sku": "CS-003",
+   "category": "womens-co-ord-sets",
+   "name": "Bow Print Co-ord Set",
+   "description": "Cute bow print shirt with a matching relaxed pant. A trendy, girly set for lounging or casual outings.\n\nFree size. Shirt chest 22\", length 32\"; pant length 38\".",
+   "fabric": null,
+   "attributes": {
+    "pieces": "2-piece (shirt + pant)",
+    "stitching": "Stitched"
+   },
+   "variants": [
+    {
+     "size": "Free Size",
+     "color": "White/Pink Bows",
+     "stock": 10
+    },
+    {
+     "size": "Free Size",
+     "color": "Pink Bows",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cs-003-1.jpg",
+    "cs-003-2.jpg",
+    "cs-003-3.jpg",
+    "cs-003-4.jpg"
+   ]
+  },
+  {
+   "sku": "CS-004",
+   "category": "womens-co-ord-sets",
+   "name": "Star Print Co-ord Set",
+   "description": "Playful star print shirt with matching pant. Soft fabric and a loose fit make it perfect for everyday comfort.\n\nFree size. Shirt chest 22\", length 32\"; pant length 38\".",
+   "fabric": null,
+   "attributes": {
+    "pieces": "2-piece (shirt + pant)",
+    "stitching": "Stitched"
+   },
+   "variants": [
+    {
+     "size": "Free Size",
+     "color": "Navy Stars",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cs-004-1.jpg",
+    "cs-004-2.jpg"
+   ]
+  },
+  {
+   "sku": "CS-005",
+   "category": "womens-co-ord-sets",
+   "name": "Circle Print Co-ord Set",
+   "description": "Shirt and pant set in a bold circle print. Comfortable, easy-fit and great for casual days.\n\nFree size. Shirt chest 22\", length 32\"; pant length 38\".",
+   "fabric": null,
+   "attributes": {
+    "pieces": "2-piece (shirt + pant)",
+    "stitching": "Stitched"
+   },
+   "variants": [
+    {
+     "size": "Free Size",
+     "color": "Multicolour Circles",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cs-005-1.jpg"
+   ]
+  },
+  {
+   "sku": "CS-006",
+   "category": "womens-co-ord-sets",
+   "name": "Ballerina Print Co-ord Set",
+   "description": "Sweet ballerina print shirt with matching pant. A soft and stylish set for nightwear or relaxed days at home.\n\nFree size. Shirt chest 22\", length 32\"; pant length 38\".",
+   "fabric": null,
+   "attributes": {
+    "pieces": "2-piece (shirt + pant)",
+    "stitching": "Stitched"
+   },
+   "variants": [
+    {
+     "size": "Free Size",
+     "color": "Pink Ballerina",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cs-006-1.jpg"
+   ]
+  },
+  {
+   "sku": "CS-007",
+   "category": "womens-co-ord-sets",
+   "name": "Space Print Co-ord Set",
+   "description": "Fun space and planets print shirt with matching pant. A comfy, eye-catching set for lounging and casual wear.\n\nFree size. Shirt chest 22\", length 32\"; pant length 38\".",
+   "fabric": null,
+   "attributes": {
+    "pieces": "2-piece (shirt + pant)",
+    "stitching": "Stitched"
+   },
+   "variants": [
+    {
+     "size": "Free Size",
+     "color": "Navy Space",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cs-007-1.jpg"
+   ]
+  },
+  {
+   "sku": "CS-008",
+   "category": "womens-co-ord-sets",
+   "name": "Striped Co-ord Set",
+   "description": "Classic striped shirt with a matching relaxed pant. A timeless look that pairs comfort with a neat, put-together feel.\n\nFree size. Shirt chest 22\", length 32\"; pant length 38\".",
+   "fabric": null,
+   "attributes": {
+    "pieces": "2-piece (shirt + pant)",
+    "stitching": "Stitched"
+   },
+   "variants": [
+    {
+     "size": "Free Size",
+     "color": "Grey Stripe",
+     "stock": 10
+    },
+    {
+     "size": "Free Size",
+     "color": "Beige Stripe",
+     "stock": 10
+    },
+    {
+     "size": "Free Size",
+     "color": "Multicolour Stripe",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cs-008-1.jpg",
+    "cs-008-2.jpg",
+    "cs-008-3.jpg",
+    "cs-008-4.jpg",
+    "cs-008-5.jpg",
+    "cs-008-6.jpg"
+   ]
+  },
+  {
+   "sku": "CS-009",
+   "category": "womens-co-ord-sets",
+   "name": "Solid Colour Co-ord Set",
+   "description": "Minimal plain shirt with matching cargo pant. A clean, versatile set you can wear anywhere.\n\nFree size. Shirt chest 22\", length 32\"; pant length 38\".",
+   "fabric": null,
+   "attributes": {
+    "pieces": "2-piece (shirt + pant)",
+    "stitching": "Stitched"
+   },
+   "variants": [
+    {
+     "size": "Free Size",
+     "color": "Blue",
+     "stock": 10
+    },
+    {
+     "size": "Free Size",
+     "color": "Grey",
+     "stock": 10
+    },
+    {
+     "size": "Free Size",
+     "color": "Beige",
+     "stock": 10
+    },
+    {
+     "size": "Free Size",
+     "color": "Light Beige",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cs-009-1.jpg",
+    "cs-009-2.jpg",
+    "cs-009-3.jpg"
+   ]
+  },
+  {
+   "sku": "CS-010",
+   "category": "womens-co-ord-sets",
+   "name": "Winter Cotton Co-ord Set",
+   "description": "Warm winter cotton shirt and pant set in a soft pink shade. Cosy, breathable and ideal for cold days.\n\nFree size. Shirt chest 22\", length 32\"; pant length 38\".",
+   "fabric": null,
+   "attributes": {
+    "pieces": "2-piece (shirt + pant)",
+    "stitching": "Stitched"
+   },
+   "variants": [
+    {
+     "size": "Free Size",
+     "color": "Pink",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cs-010-1.jpg",
+    "cs-010-2.jpg"
+   ]
+  },
+  {
+   "sku": "CS-011",
+   "category": "womens-co-ord-sets",
+   "name": "Gingerbread Print Co-ord Set",
+   "description": "Festive gingerbread print shirt with a choice of white or black pant. A fun seasonal set that is soft and comfortable.\n\nFree size. Shirt chest 22\", length 32\"; pant length 38\".",
+   "fabric": null,
+   "attributes": {
+    "pieces": "2-piece (shirt + pant)",
+    "stitching": "Stitched"
+   },
+   "variants": [
+    {
+     "size": "Free Size",
+     "color": "Black/Orange with White Pant",
+     "stock": 10
+    },
+    {
+     "size": "Free Size",
+     "color": "Black/Orange with Black Pant",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cs-011-1.jpg",
+    "cs-011-2.jpg"
+   ]
+  },
+  {
+   "sku": "CS-012",
+   "category": "womens-co-ord-sets",
+   "name": "Gingham Check Co-ord Set",
+   "description": "Fresh gingham check shirt with matching pant. A neat, trendy set for casual and lounge wear.\n\nFree size. Shirt chest 22\", length 32\"; pant length 38\".",
+   "fabric": null,
+   "attributes": {
+    "pieces": "2-piece (shirt + pant)",
+    "stitching": "Stitched"
+   },
+   "variants": [
+    {
+     "size": "Free Size",
+     "color": "Green",
+     "stock": 10
+    },
+    {
+     "size": "Free Size",
+     "color": "Pink",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cs-012-1.jpg",
+    "cs-012-2.jpg",
+    "cs-012-3.jpg"
+   ]
+  },
+  {
+   "sku": "CS-013",
+   "category": "womens-co-ord-sets",
+   "name": "Pixel Check Co-ord Set",
+   "description": "Modern pixel check print shirt with matching pant. Comfortable loose fit with a fresh, youthful look.\n\nFree size. Shirt chest 22\", length 32\"; pant length 38\".",
+   "fabric": null,
+   "attributes": {
+    "pieces": "2-piece (shirt + pant)",
+    "stitching": "Stitched"
+   },
+   "variants": [
+    {
+     "size": "Free Size",
+     "color": "Green",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cs-013-1.jpg"
+   ]
+  },
+  {
+   "sku": "CS-014",
+   "category": "womens-co-ord-sets",
+   "name": "Moon & Stars Print Co-ord Set",
+   "description": "Dreamy moon and stars print on a navy base, with matching pant. Perfect as a comfy night suit or lounge set.\n\nFree size. Shirt chest 22\", length 32\"; pant length 38\".",
+   "fabric": null,
+   "attributes": {
+    "pieces": "2-piece (shirt + pant)",
+    "stitching": "Stitched"
+   },
+   "variants": [
+    {
+     "size": "Free Size",
+     "color": "Navy",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cs-014-1.jpg"
+   ]
+  },
+  {
+   "sku": "CS-015",
+   "category": "womens-co-ord-sets",
+   "name": "Geometric Print Co-ord Set",
+   "description": "Navy shirt with a stylish geometric print and matching pant. Smart, easy and comfortable.\n\nFree size. Shirt chest 22\", length 32\"; pant length 38\".",
+   "fabric": null,
+   "attributes": {
+    "pieces": "2-piece (shirt + pant)",
+    "stitching": "Stitched"
+   },
+   "variants": [
+    {
+     "size": "Free Size",
+     "color": "Navy",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cs-015-1.jpg"
+   ]
+  },
+  {
+   "sku": "CS-016",
+   "category": "womens-co-ord-sets",
+   "name": "Speckle Print Co-ord Set",
+   "description": "Soft blue speckle print shirt with matching pant. A calm, simple set for everyday comfort.\n\nFree size. Shirt chest 22\", length 32\"; pant length 38\".",
+   "fabric": null,
+   "attributes": {
+    "pieces": "2-piece (shirt + pant)",
+    "stitching": "Stitched"
+   },
+   "variants": [
+    {
+     "size": "Free Size",
+     "color": "Blue",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cs-016-1.jpg"
+   ]
+  },
+  {
+   "sku": "CS-017",
+   "category": "womens-co-ord-sets",
+   "name": "Swirl Print Co-ord Set",
+   "description": "Beige shirt in an elegant swirl print with matching pant. A graceful, comfortable set for daily wear.\n\nFree size. Shirt chest 22\", length 32\"; pant length 38\".",
+   "fabric": null,
+   "attributes": {
+    "pieces": "2-piece (shirt + pant)",
+    "stitching": "Stitched"
+   },
+   "variants": [
+    {
+     "size": "Free Size",
+     "color": "Beige",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cs-017-1.jpg",
+    "cs-017-2.jpg"
+   ]
+  },
+  {
+   "sku": "CS-018",
+   "category": "womens-co-ord-sets",
+   "name": "Heart Print Co-ord Set",
+   "description": "White shirt with red heart print and a choice of white or black pant. A sweet, cheerful set for casual days.\n\nFree size. Shirt chest 22\", length 32\"; pant length 38\".",
+   "fabric": null,
+   "attributes": {
+    "pieces": "2-piece (shirt + pant)",
+    "stitching": "Stitched"
+   },
+   "variants": [
+    {
+     "size": "Free Size",
+     "color": "White/Red with White Pant",
+     "stock": 10
+    },
+    {
+     "size": "Free Size",
+     "color": "White/Red with Black Pant",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cs-018-1.jpg",
+    "cs-018-2.jpg"
+   ]
+  },
+  {
+   "sku": "CS-019",
+   "category": "womens-co-ord-sets",
+   "name": "Sun & Moon Print Co-ord Set",
+   "description": "Black shirt with a celestial sun and moon print and matching pant. A bold, stylish set with a relaxed fit.\n\nFree size. Shirt chest 22\", length 32\"; pant length 38\".",
+   "fabric": null,
+   "attributes": {
+    "pieces": "2-piece (shirt + pant)",
+    "stitching": "Stitched"
+   },
+   "variants": [
+    {
+     "size": "Free Size",
+     "color": "Black",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cs-019-1.jpg"
+   ]
+  },
+  {
+   "sku": "CS-020",
+   "category": "womens-co-ord-sets",
+   "name": "Maroon Shirt with Butterfly Pant",
+   "description": "Plain maroon shirt paired with a butterfly print pant. A pretty mix-and-match set that is soft and easy to wear.\n\nFree size. Shirt chest 22\", length 32\"; pant length 38\".",
+   "fabric": null,
+   "attributes": {
+    "pieces": "2-piece (shirt + pant)",
+    "stitching": "Stitched"
+   },
+   "variants": [
+    {
+     "size": "Free Size",
+     "color": "Maroon/Butterfly",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cs-020-1.jpg"
+   ]
+  },
+  {
+   "sku": "PT-001",
+   "category": "womens-pants-trousers",
+   "name": "Cargo Trousers",
+   "description": "Relaxed-fit cargo trousers with side pockets. Comfortable, practical and easy to style with any top.\n\nFree size.",
+   "fabric": null,
+   "attributes": {
+    "pieces": "1 pant",
+    "stitching": "Stitched"
+   },
+   "variants": [
+    {
+     "size": "Free Size",
+     "color": "Black",
+     "stock": 10
+    },
+    {
+     "size": "Free Size",
+     "color": "Navy",
+     "stock": 10
+    },
+    {
+     "size": "Free Size",
+     "color": "Yellow",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "pt-001-1.jpg",
+    "pt-001-2.jpg",
+    "pt-001-3.jpg"
+   ]
+  },
+  {
+   "sku": "PT-002",
+   "category": "womens-pants-trousers",
+   "name": "Denim Cargo Pants",
+   "description": "Navy denim cargo pants with utility pockets. Durable denim with a trendy relaxed fit.\n\nFree size.",
+   "fabric": null,
+   "attributes": {
+    "pieces": "1 pant",
+    "stitching": "Stitched"
+   },
+   "variants": [
+    {
+     "size": "Free Size",
+     "color": "Navy",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "pt-002-1.jpg"
+   ]
+  },
+  {
+   "sku": "PT-003",
+   "category": "womens-pants-trousers",
+   "name": "Classic Denim Pants",
+   "description": "Plain navy denim pants with a comfortable straight fit. A wardrobe basic that goes with everything.\n\nFree size.",
+   "fabric": null,
+   "attributes": {
+    "pieces": "1 pant",
+    "stitching": "Stitched"
+   },
+   "variants": [
+    {
+     "size": "Free Size",
+     "color": "Navy",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "pt-003-1.jpg",
+    "pt-003-2.jpg"
+   ]
+  },
+  {
+   "sku": "PT-004",
+   "category": "womens-pants-trousers",
+   "name": "Embroidered Denim - Star 'Fashion'",
+   "description": "Navy denim with star and 'Fashion' embroidery. Adds a playful detail to everyday denim.\n\nFree size.",
+   "fabric": null,
+   "attributes": {
+    "pieces": "1 pant",
+    "stitching": "Stitched"
+   },
+   "variants": [
+    {
+     "size": "Free Size",
+     "color": "Navy",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "pt-004-1.jpg"
+   ]
+  },
+  {
+   "sku": "PT-005",
+   "category": "womens-pants-trousers",
+   "name": "Embroidered Denim - 'Happy Time'",
+   "description": "Navy denim with fun 'Happy Time' embroidery. Comfortable fit with a youthful look.\n\nFree size.",
+   "fabric": null,
+   "attributes": {
+    "pieces": "1 pant",
+    "stitching": "Stitched"
+   },
+   "variants": [
+    {
+     "size": "Free Size",
+     "color": "Navy",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "pt-005-1.jpg"
+   ]
+  },
+  {
+   "sku": "PT-006",
+   "category": "womens-pants-trousers",
+   "name": "Embroidered Denim - 'Teen Club'",
+   "description": "Navy denim with trendy 'Zoom / Teen Club' embroidery. Casual, comfy and stylish.\n\nFree size.",
+   "fabric": null,
+   "attributes": {
+    "pieces": "1 pant",
+    "stitching": "Stitched"
+   },
+   "variants": [
+    {
+     "size": "Free Size",
+     "color": "Navy",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "pt-006-1.jpg"
+   ]
+  },
+  {
+   "sku": "PT-007",
+   "category": "womens-pants-trousers",
+   "name": "Floral Embroidered Pants",
+   "description": "Pants with delicate floral embroidery. A soft, feminine touch on a comfortable everyday fit.\n\nFree size.",
+   "fabric": null,
+   "attributes": {
+    "pieces": "1 pant",
+    "stitching": "Stitched"
+   },
+   "variants": [
+    {
+     "size": "Free Size",
+     "color": "Black",
+     "stock": 10
+    },
+    {
+     "size": "Free Size",
+     "color": "Navy",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "pt-007-1.jpg",
+    "pt-007-2.jpg"
+   ]
+  },
+  {
+   "sku": "PT-008",
+   "category": "womens-pants-trousers",
+   "name": "Pink Embroidered Pants",
+   "description": "Pink pants with pretty embroidery detail. Soft, comfortable and easy to pair.\n\nFree size.",
+   "fabric": null,
+   "attributes": {
+    "pieces": "1 pant",
+    "stitching": "Stitched"
+   },
+   "variants": [
+    {
+     "size": "Free Size",
+     "color": "Pink",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "pt-008-1.jpg",
+    "pt-008-2.jpg"
+   ]
+  },
+  {
+   "sku": "PT-009",
+   "category": "womens-pants-trousers",
+   "name": "Butterfly Print Pants",
+   "description": "Light pants with an all-over butterfly print. Breezy, cute and great for casual wear.\n\nFree size.",
+   "fabric": null,
+   "attributes": {
+    "pieces": "1 pant",
+    "stitching": "Stitched"
+   },
+   "variants": [
+    {
+     "size": "Free Size",
+     "color": "Sky Blue",
+     "stock": 10
+    },
+    {
+     "size": "Free Size",
+     "color": "White/Blue",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "pt-009-1.jpg",
+    "pt-009-2.jpg"
+   ]
+  },
+  {
+   "sku": "PT-010",
+   "category": "womens-pants-trousers",
+   "name": "Butterfly Embroidered Pants",
+   "description": "Sky blue pants with butterfly embroidery. A sweet, stylish pant for daily wear.\n\nFree size.",
+   "fabric": null,
+   "attributes": {
+    "pieces": "1 pant",
+    "stitching": "Stitched"
+   },
+   "variants": [
+    {
+     "size": "Free Size",
+     "color": "Sky Blue",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "pt-010-1.jpg"
+   ]
+  },
+  {
+   "sku": "T2-001",
+   "category": "towel-sets-2-piece",
+   "name": "Greek Key Border Towel Set",
+   "description": "Soft cotton towels finished with an elegant Greek-key border. Absorbent, quick-drying and a classy touch for any bathroom.\n\n2-piece set (bath towel + hand towel). Cotton terry.",
+   "fabric": "Cotton terry",
+   "attributes": {
+    "pieces": "2 pieces"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Beige/Gold",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Lavender",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "t2-001-1.jpg",
+    "t2-001-2.jpg"
+   ]
+  },
+  {
+   "sku": "T2-002",
+   "category": "towel-sets-2-piece",
+   "name": "Gold Star Border Towel Set",
+   "description": "Plush towels with a shimmering gold star border. Soft on skin and highly absorbent.\n\n2-piece set (bath towel + hand towel). Cotton terry.",
+   "fabric": "Cotton terry",
+   "attributes": {
+    "pieces": "2 pieces"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Brown",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Pink",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "t2-002-1.jpg",
+    "t2-002-2.jpg"
+   ]
+  },
+  {
+   "sku": "T2-003",
+   "category": "towel-sets-2-piece",
+   "name": "Gold Circle Border Towel Set",
+   "description": "Rich-coloured towels with a gold circle border. A luxurious look with everyday softness.\n\n2-piece set (bath towel + hand towel). Cotton terry.",
+   "fabric": "Cotton terry",
+   "attributes": {
+    "pieces": "2 pieces"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Red",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Magenta",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "t2-003-1.jpg",
+    "t2-003-2.jpg"
+   ]
+  },
+  {
+   "sku": "T2-004",
+   "category": "towel-sets-2-piece",
+   "name": "Chain Circle Border Towel Set",
+   "description": "Soft terry towels with a decorative chain-circle border. Absorbent and long-lasting.\n\n2-piece set (bath towel + hand towel). Cotton terry.",
+   "fabric": "Cotton terry",
+   "attributes": {
+    "pieces": "2 pieces"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Red",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Purple",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "t2-004-1.jpg",
+    "t2-004-2.jpg"
+   ]
+  },
+  {
+   "sku": "T2-005",
+   "category": "towel-sets-2-piece",
+   "name": "Gold Knot Border Towel Set",
+   "description": "Bright towels with a gold knot motif border. Soft, fluffy and gift-ready.\n\n2-piece set (bath towel + hand towel). Cotton terry.",
+   "fabric": "Cotton terry",
+   "attributes": {
+    "pieces": "2 pieces"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Hot Pink",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Lavender",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "t2-005-1.jpg",
+    "t2-005-2.jpg"
+   ]
+  },
+  {
+   "sku": "T2-006",
+   "category": "towel-sets-2-piece",
+   "name": "Lattice Border Towel Set",
+   "description": "Cotton towels with a woven lattice border. Absorbent, soft and stylish.\n\n2-piece set (bath towel + hand towel). Cotton terry.",
+   "fabric": "Cotton terry",
+   "attributes": {
+    "pieces": "2 pieces"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Teal",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Plum",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Coral",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "t2-006-1.jpg",
+    "t2-006-2.jpg",
+    "t2-006-3.jpg",
+    "t2-006-4.jpg"
+   ]
+  },
+  {
+   "sku": "T2-007",
+   "category": "towel-sets-2-piece",
+   "name": "Brushstroke Border Towel Set",
+   "description": "Towels with an artistic brushstroke border. A modern look with plush softness.\n\n2-piece set (bath towel + hand towel). Cotton terry.",
+   "fabric": "Cotton terry",
+   "attributes": {
+    "pieces": "2 pieces"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Navy",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Crimson",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Rose Red",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "t2-007-1.jpg",
+    "t2-007-2.jpg",
+    "t2-007-3.jpg"
+   ]
+  },
+  {
+   "sku": "T2-008",
+   "category": "towel-sets-2-piece",
+   "name": "Gold Diamond Border Towel Set",
+   "description": "Soft towels with a gold diamond border. Elegant enough for guests, practical for daily use.\n\n2-piece set (bath towel + hand towel). Cotton terry.",
+   "fabric": "Cotton terry",
+   "attributes": {
+    "pieces": "2 pieces"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Sage",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "White",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Cream",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "t2-008-1.jpg",
+    "t2-008-2.jpg",
+    "t2-008-3.jpg"
+   ]
+  },
+  {
+   "sku": "T2-009",
+   "category": "towel-sets-2-piece",
+   "name": "Tribal Diamond Border Towel Set",
+   "description": "Cotton towels with a bold tribal diamond border. Soft, absorbent and full of character.\n\n2-piece set (bath towel + hand towel). Cotton terry.",
+   "fabric": "Cotton terry",
+   "attributes": {
+    "pieces": "2 pieces"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Red",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Grey",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Orange",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "t2-009-1.jpg",
+    "t2-009-2.jpg",
+    "t2-009-3.jpg"
+   ]
+  },
+  {
+   "sku": "T2-010",
+   "category": "towel-sets-2-piece",
+   "name": "Ribbed Towel Set",
+   "description": "Textured ribbed towels that dry fast and feel soft. A simple, fresh look.\n\n2-piece set (bath towel + hand towel). Cotton terry.",
+   "fabric": "Cotton terry",
+   "attributes": {
+    "pieces": "2 pieces"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Yellow",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Pink",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "t2-010-1.jpg",
+    "t2-010-2.jpg"
+   ]
+  },
+  {
+   "sku": "T2-011",
+   "category": "towel-sets-2-piece",
+   "name": "Striped Towel Set",
+   "description": "Classic striped towels in rich shades. Soft, absorbent and easy to care for.\n\n2-piece set (bath towel + hand towel). Cotton terry.",
+   "fabric": "Cotton terry",
+   "attributes": {
+    "pieces": "2 pieces"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Maroon",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Red",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "t2-011-1.jpg",
+    "t2-011-2.jpg"
+   ]
+  },
+  {
+   "sku": "T2-012",
+   "category": "towel-sets-2-piece",
+   "name": "Swirl Towel Set",
+   "description": "Red towels with an elegant swirl design. Soft cotton terry for everyday comfort.\n\n2-piece set (bath towel + hand towel). Cotton terry.",
+   "fabric": "Cotton terry",
+   "attributes": {
+    "pieces": "2 pieces"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Red",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "t2-012-1.jpg"
+   ]
+  },
+  {
+   "sku": "T2-013",
+   "category": "towel-sets-2-piece",
+   "name": "Celtic Knot Towel Set",
+   "description": "Magenta towels with a Celtic-knot border. Plush, absorbent and eye-catching.\n\n2-piece set (bath towel + hand towel). Cotton terry.",
+   "fabric": "Cotton terry",
+   "attributes": {
+    "pieces": "2 pieces"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Magenta",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "t2-013-1.jpg"
+   ]
+  },
+  {
+   "sku": "T2-014",
+   "category": "towel-sets-2-piece",
+   "name": "Polka Border Towel Set",
+   "description": "Pink towels with a playful polka dot border. Soft and absorbent.\n\n2-piece set (bath towel + hand towel). Cotton terry.",
+   "fabric": "Cotton terry",
+   "attributes": {
+    "pieces": "2 pieces"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Pink",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "t2-014-1.jpg"
+   ]
+  },
+  {
+   "sku": "T2-016",
+   "category": "towel-sets-2-piece",
+   "name": "Pinstripe Bath Towel Set",
+   "description": "Large bath towels with a fine pinstripe pattern. Thick, soft and absorbent.\n\nBath size 27\" x 54\". 2 pieces.",
+   "fabric": "Cotton terry",
+   "attributes": {
+    "dimensions": "Bath size 27\" x 54\"",
+    "pieces": "2 pieces"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Pink",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Sage",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Navy",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "t2-016-1.jpg",
+    "t2-016-2.jpg",
+    "t2-016-3.jpg"
+   ]
+  },
+  {
+   "sku": "T2-017",
+   "category": "towel-sets-2-piece",
+   "name": "Rainbow Stripe Bath Towel Set",
+   "description": "Bright rainbow stripe bath towels. Great for the bathroom, pool or beach.\n\nBath size. 2 pieces.",
+   "fabric": "Cotton terry",
+   "attributes": {
+    "pieces": "2 pieces"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Multicolour",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "t2-017-1.jpg"
+   ]
+  },
+  {
+   "sku": "T2-018",
+   "category": "towel-sets-2-piece",
+   "name": "Cabana Stripe Bath Towel Set",
+   "description": "Classic cabana stripe towels in turquoise and white. Perfect for bath, pool or beach.\n\nBath size. 2 pieces.",
+   "fabric": "Cotton terry",
+   "attributes": {
+    "pieces": "2 pieces"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Turquoise/White",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "t2-018-1.jpg"
+   ]
+  },
+  {
+   "sku": "T5-001",
+   "category": "towel-sets-5-piece",
+   "name": "Classic Dobby Border Towel Set",
+   "description": "Solid-colour towels with a woven dobby border. Soft, absorbent and great value for the whole family.\n\n5-piece set. Cotton terry.",
+   "fabric": "Cotton terry",
+   "attributes": {
+    "pieces": "5 pieces"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Turquoise",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Blue",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Grey",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Mustard",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Purple",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Sky Blue",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "t5-001-1.jpg",
+    "t5-001-2.jpg",
+    "t5-001-3.jpg",
+    "t5-001-4.jpg",
+    "t5-001-5.jpg",
+    "t5-001-6.jpg"
+   ]
+  },
+  {
+   "sku": "T5-002",
+   "category": "towel-sets-5-piece",
+   "name": "Plain Solid Towel Set",
+   "description": "Simple solid towels in soft cotton terry. Quick-drying and gentle on skin.\n\n5-piece set. Cotton terry.",
+   "fabric": "Cotton terry",
+   "attributes": {
+    "pieces": "5 pieces"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Sky Blue",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Turquoise",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "t5-002-1.jpg",
+    "t5-002-2.jpg",
+    "t5-002-3.jpg"
+   ]
+  },
+  {
+   "sku": "T5-003",
+   "category": "towel-sets-5-piece",
+   "name": "Gold Stripe Towel Set",
+   "description": "Bright towels with gold stripe accents. A festive, luxurious look.\n\n5-piece set. Cotton terry.",
+   "fabric": "Cotton terry",
+   "attributes": {
+    "pieces": "5 pieces"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Hot Pink",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Red",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "t5-003-1.jpg",
+    "t5-003-2.jpg"
+   ]
+  },
+  {
+   "sku": "T5-004",
+   "category": "towel-sets-5-piece",
+   "name": "Gold Star Border Towel Set (5 pc)",
+   "description": "Plush towels with a gold star border. A complete set for the bathroom or a ready gift.\n\n5-piece set. Cotton terry.",
+   "fabric": "Cotton terry",
+   "attributes": {
+    "pieces": "5 pieces"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Royal Blue",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Brown",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Grey",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Teal",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Purple",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "t5-004-1.jpg",
+    "t5-004-2.jpg",
+    "t5-004-3.jpg",
+    "t5-004-4.jpg",
+    "t5-004-5.jpg",
+    "t5-004-6.jpg"
+   ]
+  },
+  {
+   "sku": "T5-005",
+   "category": "towel-sets-5-piece",
+   "name": "Embroidered White Towel Set",
+   "description": "Crisp white towels with delicate embroidery. Hotel-style elegance for your home.\n\n5-piece set. Cotton terry.",
+   "fabric": "Cotton terry",
+   "attributes": {
+    "pieces": "5 pieces"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Butterfly",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Dot",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Flower",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "t5-005-1.jpg",
+    "t5-005-2.jpg",
+    "t5-005-3.jpg"
+   ]
+  },
+  {
+   "sku": "T5-006",
+   "category": "towel-sets-5-piece",
+   "name": "Geometric Towel Set",
+   "description": "Pink towels with a modern geometric pattern. Soft and absorbent.\n\n5-piece set. Cotton terry.",
+   "fabric": "Cotton terry",
+   "attributes": {
+    "pieces": "5 pieces"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Pink",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "t5-006-1.jpg"
+   ]
+  },
+  {
+   "sku": "T5-007",
+   "category": "towel-sets-5-piece",
+   "name": "Brushstroke Border Towel Set (5 pc)",
+   "description": "Towels with an artistic brushstroke border. Modern style with everyday softness.\n\n5-piece set. Cotton terry.",
+   "fabric": "Cotton terry",
+   "attributes": {
+    "pieces": "5 pieces"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Purple",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Navy",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Rust",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "t5-007-1.jpg",
+    "t5-007-2.jpg",
+    "t5-007-3.jpg"
+   ]
+  },
+  {
+   "sku": "T5-008",
+   "category": "towel-sets-5-piece",
+   "name": "Tribal Diamond Towel Set (5 pc)",
+   "description": "Brown towels with a tribal diamond border. Earthy, soft and long-lasting.\n\n5-piece set. Cotton terry.",
+   "fabric": "Cotton terry",
+   "attributes": {
+    "pieces": "5 pieces"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Brown",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "t5-008-1.jpg"
+   ]
+  },
+  {
+   "sku": "T5-009",
+   "category": "towel-sets-5-piece",
+   "name": "Herringbone Stripe Towel Set",
+   "description": "Textured towels with a herringbone stripe band. Smart, modern and very absorbent.\n\n5-piece set. Cotton terry.",
+   "fabric": "Cotton terry",
+   "attributes": {
+    "pieces": "5 pieces"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Grey",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Black",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "t5-009-1.jpg",
+    "t5-009-2.jpg"
+   ]
+  },
+  {
+   "sku": "T5-010",
+   "category": "towel-sets-5-piece",
+   "name": "Art Deco Arch Border Towel Set",
+   "description": "Towels with a premium art-deco arch border in copper tones. A luxe look for modern bathrooms.\n\n5-piece set. Cotton terry.",
+   "fabric": "Cotton terry",
+   "attributes": {
+    "pieces": "5 pieces"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Black",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Cream",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Rust",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "t5-010-1.jpg",
+    "t5-010-2.jpg",
+    "t5-010-3.jpg"
+   ]
+  },
+  {
+   "sku": "T5-011",
+   "category": "towel-sets-5-piece",
+   "name": "Embossed Leaf Towel Set",
+   "description": "White towels with an embossed leaf pattern. Soft, elegant and hotel-quality.\n\n5-piece set. Cotton terry.",
+   "fabric": "Cotton terry",
+   "attributes": {
+    "pieces": "5 pieces"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "White",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "t5-011-1.jpg"
+   ]
+  },
+  {
+   "sku": "T5-012",
+   "category": "towel-sets-5-piece",
+   "name": "Multi-Stripe Towel Set",
+   "description": "Magenta towels with a multicolour stripe band. Bright, soft and absorbent.\n\n5-piece set. Cotton terry.",
+   "fabric": "Cotton terry",
+   "attributes": {
+    "pieces": "5 pieces"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Magenta",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "t5-012-1.jpg"
+   ]
+  },
+  {
+   "sku": "CV-001",
+   "category": "cushion-covers-velvet-embroidered",
+   "name": "Gold Foil Velvet Medallion Cushion Cover",
+   "description": "Soft velvet cover with a gold foil medallion print. Adds a touch of luxury to any sofa.\n\nCushion cover only (filler not included).",
+   "fabric": null,
+   "attributes": {
+    "pieces": "Cover only (filler not included)"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Black",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Grey",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cv-001-1.jpg",
+    "cv-001-2.jpg"
+   ]
+  },
+  {
+   "sku": "CV-002",
+   "category": "cushion-covers-velvet-embroidered",
+   "name": "Gold Foil Velvet Scroll Cushion Cover",
+   "description": "Velvet cushion cover with an elegant gold scroll design. Rich look, soft feel.\n\nCushion cover only (filler not included).",
+   "fabric": null,
+   "attributes": {
+    "pieces": "Cover only (filler not included)"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Rust",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Grey",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cv-002-1.jpg",
+    "cv-002-2.jpg",
+    "cv-002-3.jpg"
+   ]
+  },
+  {
+   "sku": "CV-003",
+   "category": "cushion-covers-velvet-embroidered",
+   "name": "Gold Foil Velvet Greek Key Cushion Cover",
+   "description": "Velvet cover with a gold Greek-key border. Classic and stylish.\n\nCushion cover only (filler not included).",
+   "fabric": null,
+   "attributes": {
+    "pieces": "Cover only (filler not included)"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Grey",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Rust",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cv-003-1.jpg",
+    "cv-003-2.jpg"
+   ]
+  },
+  {
+   "sku": "CV-004",
+   "category": "cushion-covers-velvet-embroidered",
+   "name": "Gold Foil Velvet Damask Cushion Cover",
+   "description": "Velvet cover with an ornate gold damask print. Perfect for formal living rooms.\n\nCushion cover only (filler not included).",
+   "fabric": null,
+   "attributes": {
+    "pieces": "Cover only (filler not included)"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Grey Damask",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Rust Corner Floral",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cv-004-1.jpg",
+    "cv-004-2.jpg",
+    "cv-004-3.jpg"
+   ]
+  },
+  {
+   "sku": "CV-005",
+   "category": "cushion-covers-velvet-embroidered",
+   "name": "Gold Foil Velvet Wreath Cushion Cover",
+   "description": "Rust velvet cover with a gold wreath design. A warm, elegant accent.\n\nCushion cover only (filler not included).",
+   "fabric": null,
+   "attributes": {
+    "pieces": "Cover only (filler not included)"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Rust Floral Wreath",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Rust Leaf Wreath",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cv-005-1.jpg",
+    "cv-005-2.jpg"
+   ]
+  },
+  {
+   "sku": "CV-006",
+   "category": "cushion-covers-velvet-embroidered",
+   "name": "Pom-Pom Gold Zigzag Velvet Cushion Cover",
+   "description": "Velvet cover with gold zigzag stripes and pom-pom edging. Fun, bright and luxurious.\n\nCushion cover only (filler not included).",
+   "fabric": null,
+   "attributes": {
+    "pieces": "Cover only (filler not included)"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Red",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Mustard",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Teal",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Beige",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Brown",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Grey",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Royal Blue",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cv-006-1.jpg",
+    "cv-006-2.jpg",
+    "cv-006-3.jpg",
+    "cv-006-4.jpg",
+    "cv-006-5.jpg",
+    "cv-006-6.jpg",
+    "cv-006-7.jpg"
+   ]
+  },
+  {
+   "sku": "CV-007",
+   "category": "cushion-covers-velvet-embroidered",
+   "name": "Smile Tufted Velvet Cushion Cover",
+   "description": "Tufted velvet cover with a smile-pattern texture and pom-pom trim. Soft and playful.\n\nCushion cover only (filler not included).",
+   "fabric": null,
+   "attributes": {
+    "pieces": "Cover only (filler not included)"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "White",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Black",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Mustard",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Beige",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Royal Blue",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Red",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Teal",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cv-007-1.jpg",
+    "cv-007-2.jpg",
+    "cv-007-3.jpg",
+    "cv-007-4.jpg",
+    "cv-007-5.jpg",
+    "cv-007-6.jpg",
+    "cv-007-7.jpg"
+   ]
+  },
+  {
+   "sku": "CV-008",
+   "category": "cushion-covers-velvet-embroidered",
+   "name": "Gold Laser-Cut Pom-Pom Cushion Cover",
+   "description": "Velvet cover with a gold laser-cut strip and white pom-poms. A statement piece for your sofa.\n\nCushion cover only (filler not included).",
+   "fabric": null,
+   "attributes": {
+    "pieces": "Cover only (filler not included)"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Black",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Red",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Teal",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cv-008-1.jpg",
+    "cv-008-2.jpg",
+    "cv-008-3.jpg"
+   ]
+  },
+  {
+   "sku": "CV-009",
+   "category": "cushion-covers-velvet-embroidered",
+   "name": "Crewel Embroidered Cushion Cover",
+   "description": "Hand-finished crewel embroidery in rich colours. Traditional craft with a vibrant look.\n\nCushion cover only (filler not included).",
+   "fabric": null,
+   "attributes": {
+    "pieces": "Cover only (filler not included)"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Red Mandala",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Pink-Green Floral",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Orange Floral",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Red Star Medallion",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Multicolour Flowers",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Multicolour Scroll",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cv-009-1.jpg",
+    "cv-009-2.jpg",
+    "cv-009-3.jpg",
+    "cv-009-4.jpg",
+    "cv-009-5.jpg",
+    "cv-009-6.jpg"
+   ]
+  },
+  {
+   "sku": "CV-010",
+   "category": "cushion-covers-velvet-embroidered",
+   "name": "Beaded Velvet Medallion Cushion Cover",
+   "description": "Velvet cover with a beaded medallion centrepiece. Glamorous and elegant.\n\nCushion cover only (filler not included).",
+   "fabric": null,
+   "attributes": {
+    "pieces": "Cover only (filler not included)"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Black/Silver",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Grey/Silver",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Gold",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cv-010-1.jpg",
+    "cv-010-2.jpg",
+    "cv-010-3.jpg"
+   ]
+  },
+  {
+   "sku": "CV-011",
+   "category": "cushion-covers-velvet-embroidered",
+   "name": "Navy & Mustard Geometric Printed Cushion Cover",
+   "description": "Printed cushion cover in navy and mustard geometric designs. Mix and match for a modern look.\n\nCushion cover only (filler not included).",
+   "fabric": null,
+   "attributes": {
+    "pieces": "Cover only (filler not included)"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Knot",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Starburst",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Chevron",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Cross-Flower",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Petal",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Star",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Flower",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Block",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cv-011-1.jpg",
+    "cv-011-2.jpg",
+    "cv-011-3.jpg",
+    "cv-011-4.jpg",
+    "cv-011-5.jpg",
+    "cv-011-6.jpg",
+    "cv-011-7.jpg",
+    "cv-011-8.jpg"
+   ]
+  },
+  {
+   "sku": "CV-012",
+   "category": "cushion-covers-velvet-embroidered",
+   "name": "Boho Printed Cushion Cover",
+   "description": "Colourful boho print covers. Brighten up any room instantly.\n\nCushion cover only (filler not included).",
+   "fabric": null,
+   "attributes": {
+    "pieces": "Cover only (filler not included)"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Blue Tile",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Red Mandala",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Aztec",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cv-012-1.jpg",
+    "cv-012-2.jpg",
+    "cv-012-3.jpg"
+   ]
+  },
+  {
+   "sku": "CV-013",
+   "category": "cushion-covers-velvet-embroidered",
+   "name": "Maroon & Grey Printed Cushion Cover",
+   "description": "Printed covers in maroon and grey. Smart, modern and easy to style.\n\nCushion cover only (filler not included).",
+   "fabric": null,
+   "attributes": {
+    "pieces": "Cover only (filler not included)"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Block",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Chevron",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cv-013-1.jpg",
+    "cv-013-2.jpg"
+   ]
+  },
+  {
+   "sku": "CP-001",
+   "category": "cushion-covers-plush-faux-fur",
+   "name": "Bubble Grid Plush Cushion Cover",
+   "description": "Ultra-soft plush cover with a raised bubble grid texture. Cosy and modern.\n\nCushion cover only (filler not included).",
+   "fabric": "Plush",
+   "attributes": {
+    "pieces": "Cover only (filler not included)"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Pink",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Grey",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Black",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Brown",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "White",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Red",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Cream",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Tan",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Teal",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cp-001-1.jpg",
+    "cp-001-2.jpg",
+    "cp-001-3.jpg",
+    "cp-001-4.jpg",
+    "cp-001-5.jpg",
+    "cp-001-6.jpg",
+    "cp-001-7.jpg",
+    "cp-001-8.jpg",
+    "cp-001-9.jpg"
+   ]
+  },
+  {
+   "sku": "CP-002",
+   "category": "cushion-covers-plush-faux-fur",
+   "name": "Gold Ginkgo Leaf Plush Cushion Cover",
+   "description": "Soft faux fur cover with gold ginkgo leaf print. Warm, plush and elegant.\n\nCushion cover only (filler not included).",
+   "fabric": "Plush",
+   "attributes": {
+    "pieces": "Cover only (filler not included)"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Grey",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Tan",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Brown",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Black",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Red",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cp-002-1.jpg",
+    "cp-002-2.jpg",
+    "cp-002-3.jpg",
+    "cp-002-4.jpg",
+    "cp-002-5.jpg",
+    "cp-002-6.jpg"
+   ]
+  },
+  {
+   "sku": "CP-003",
+   "category": "cushion-covers-plush-faux-fur",
+   "name": "Gold Feather Plush Cushion Cover",
+   "description": "Faux fur cover with shimmering gold feather print. A cosy, luxe accent.\n\nCushion cover only (filler not included).",
+   "fabric": "Plush",
+   "attributes": {
+    "pieces": "Cover only (filler not included)"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Black",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Red",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cp-003-1.jpg",
+    "cp-003-2.jpg"
+   ]
+  },
+  {
+   "sku": "CP-004",
+   "category": "cushion-covers-plush-faux-fur",
+   "name": "Braided Rib Plush Cushion Cover",
+   "description": "Plush cover with a braided rib texture. Super soft and stylish.\n\nCushion cover only (filler not included).",
+   "fabric": "Plush",
+   "attributes": {
+    "pieces": "Cover only (filler not included)"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Red",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Black",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Pink",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Teal",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Grey",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Mustard",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Brown",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cp-004-1.jpg",
+    "cp-004-2.jpg",
+    "cp-004-3.jpg",
+    "cp-004-4.jpg",
+    "cp-004-5.jpg",
+    "cp-004-6.jpg",
+    "cp-004-7.jpg",
+    "cp-004-8.jpg",
+    "cp-004-9.jpg",
+    "cp-004-10.jpg"
+   ]
+  },
+  {
+   "sku": "CP-005",
+   "category": "cushion-covers-plush-faux-fur",
+   "name": "Silver Triangle Faux Fur Cushion Cover",
+   "description": "Soft faux fur with a silver triangle foil pattern. Modern sparkle with cosy comfort.\n\nCushion cover only (filler not included).",
+   "fabric": "Plush",
+   "attributes": {
+    "pieces": "Cover only (filler not included)"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Pink",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Grey",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Mauve",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Brown",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "White",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Teal",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Red",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Black",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Tan",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Cream",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cp-005-1.jpg",
+    "cp-005-2.jpg",
+    "cp-005-3.jpg",
+    "cp-005-4.jpg",
+    "cp-005-5.jpg",
+    "cp-005-6.jpg",
+    "cp-005-7.jpg",
+    "cp-005-8.jpg",
+    "cp-005-9.jpg",
+    "cp-005-10.jpg"
+   ]
+  },
+  {
+   "sku": "CP-006",
+   "category": "cushion-covers-plush-faux-fur",
+   "name": "Honeycomb Plush Cushion Cover",
+   "description": "Plush cover with a raised honeycomb texture. Soft and eye-catching.\n\nCushion cover only (filler not included).",
+   "fabric": "Plush",
+   "attributes": {
+    "pieces": "Cover only (filler not included)"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Cream",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Mustard",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "White",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Frosted Grey",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cp-006-1.jpg",
+    "cp-006-2.jpg",
+    "cp-006-3.jpg",
+    "cp-006-4.jpg"
+   ]
+  },
+  {
+   "sku": "CP-007",
+   "category": "cushion-covers-plush-faux-fur",
+   "name": "Metallic Bark Plush Cushion Cover",
+   "description": "Plush cover with a metallic bark-texture finish. Rich shimmer on a soft base.\n\nCushion cover only (filler not included).",
+   "fabric": "Plush",
+   "attributes": {
+    "pieces": "Cover only (filler not included)"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Grey",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Teal",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Brown",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Pink",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "White-Gold",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Tan-Gold",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Black-Copper",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "White-Copper",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cp-007-1.jpg",
+    "cp-007-2.jpg",
+    "cp-007-3.jpg",
+    "cp-007-4.jpg",
+    "cp-007-5.jpg",
+    "cp-007-6.jpg",
+    "cp-007-7.jpg",
+    "cp-007-8.jpg"
+   ]
+  },
+  {
+   "sku": "CP-008",
+   "category": "cushion-covers-plush-faux-fur",
+   "name": "Y-Rib Plush Cushion Cover",
+   "description": "Soft plush cover with a Y-rib texture. Cosy and versatile.\n\nCushion cover only (filler not included).",
+   "fabric": "Plush",
+   "attributes": {
+    "pieces": "Cover only (filler not included)"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Grey",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Sage",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Lavender",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Tan",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Pink",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Teal",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Beige",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Long-Fur Grey",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cp-008-1.jpg",
+    "cp-008-2.jpg",
+    "cp-008-3.jpg",
+    "cp-008-4.jpg",
+    "cp-008-5.jpg",
+    "cp-008-6.jpg",
+    "cp-008-7.jpg"
+   ]
+  },
+  {
+   "sku": "CP-009",
+   "category": "cushion-covers-plush-faux-fur",
+   "name": "Zebra Rib Plush Cushion Cover",
+   "description": "Plush ribbed cover with a two-tone zebra print. Bold and soft.\n\nCushion cover only (filler not included).",
+   "fabric": "Plush",
+   "attributes": {
+    "pieces": "Cover only (filler not included)"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Green/White",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Mustard/White",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Brown/White",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cp-009-1.jpg",
+    "cp-009-2.jpg",
+    "cp-009-3.jpg"
+   ]
+  },
+  {
+   "sku": "CP-010",
+   "category": "cushion-covers-plush-faux-fur",
+   "name": "Diamond Tufted Plush Cushion Cover",
+   "description": "Plush cover with a tufted diamond texture. Elegant and very soft.\n\nCushion cover only (filler not included).",
+   "fabric": "Plush",
+   "attributes": {
+    "pieces": "Cover only (filler not included)"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Beige",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Sage",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "White",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Grey",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Brown",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Pink",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Cream/Grey",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cp-010-1.jpg",
+    "cp-010-2.jpg",
+    "cp-010-3.jpg",
+    "cp-010-4.jpg",
+    "cp-010-5.jpg",
+    "cp-010-6.jpg",
+    "cp-010-7.jpg"
+   ]
+  },
+  {
+   "sku": "CP-011",
+   "category": "cushion-covers-plush-faux-fur",
+   "name": "Block Weave Plush Cushion Cover",
+   "description": "Plush cover with a block-weave texture. Neutral, cosy and modern.\n\nCushion cover only (filler not included).",
+   "fabric": "Plush",
+   "attributes": {
+    "pieces": "Cover only (filler not included)"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Cream",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Tan",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Grey",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cp-011-1.jpg",
+    "cp-011-2.jpg",
+    "cp-011-3.jpg"
+   ]
+  },
+  {
+   "sku": "CP-012",
+   "category": "cushion-covers-plush-faux-fur",
+   "name": "Waffle Plush Cushion Cover",
+   "description": "Soft waffle-texture plush cover in bright colours. Comfy and cheerful.\n\nCushion cover only (filler not included).",
+   "fabric": "Plush",
+   "attributes": {
+    "pieces": "Cover only (filler not included)"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Purple",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Mustard",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Blue",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Tan",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Red",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Orange",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Cream",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cp-012-1.jpg",
+    "cp-012-2.jpg",
+    "cp-012-3.jpg",
+    "cp-012-4.jpg",
+    "cp-012-5.jpg",
+    "cp-012-6.jpg",
+    "cp-012-7.jpg"
+   ]
+  },
+  {
+   "sku": "CP-013",
+   "category": "cushion-covers-plush-faux-fur",
+   "name": "Pebble Tufted Plush Cushion Cover",
+   "description": "Plush cover with a tufted pebble pattern. Soft, modern and trendy.\n\nCushion cover only (filler not included).",
+   "fabric": "Plush",
+   "attributes": {
+    "pieces": "Cover only (filler not included)"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Pink",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Beige",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Grey",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Dusty Rose",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Peach",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "White",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Red",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Mint",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cp-013-1.jpg",
+    "cp-013-2.jpg",
+    "cp-013-3.jpg",
+    "cp-013-4.jpg",
+    "cp-013-5.jpg",
+    "cp-013-6.jpg",
+    "cp-013-7.jpg",
+    "cp-013-8.jpg"
+   ]
+  },
+  {
+   "sku": "CP-014",
+   "category": "cushion-covers-plush-faux-fur",
+   "name": "Sunflower Texture Plush Cushion Cover",
+   "description": "Plush cover with a raised sunflower texture. Cosy with a unique look.\n\nCushion cover only (filler not included).",
+   "fabric": "Plush",
+   "attributes": {
+    "pieces": "Cover only (filler not included)"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Beige",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Black/White",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Grey",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cp-014-1.jpg",
+    "cp-014-2.jpg",
+    "cp-014-3.jpg"
+   ]
+  },
+  {
+   "sku": "CP-015",
+   "category": "cushion-covers-plush-faux-fur",
+   "name": "Shaggy Faux Fur Cushion Cover",
+   "description": "Long-pile shaggy faux fur cover. Extra soft and warm.\n\nCushion cover only (filler not included).",
+   "fabric": "Plush",
+   "attributes": {
+    "pieces": "Cover only (filler not included)"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Grey",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cp-015-1.jpg"
+   ]
+  },
+  {
+   "sku": "CP-016",
+   "category": "cushion-covers-plush-faux-fur",
+   "name": "Tie-Dye Stripe Plush Cushion Cover",
+   "description": "Plush cover with a soft tie-dye stripe. Fun and cosy.\n\nCushion cover only (filler not included).",
+   "fabric": "Plush",
+   "attributes": {
+    "pieces": "Cover only (filler not included)"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Pink/White",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cp-016-1.jpg"
+   ]
+  },
+  {
+   "sku": "CU-001",
+   "category": "curtains",
+   "name": "Zebra & Wood Print Curtain",
+   "description": "Modern curtain with a zebra-stripe top fading into a wood-grain print. A bold statement for living rooms.\n\nReady-made curtain. Size: to be confirmed.",
+   "fabric": null,
+   "attributes": {},
+   "variants": [
+    {
+     "size": null,
+     "color": "Brown",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Teal",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Navy",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Rust",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Red",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Blue-Grey",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Grey",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Maroon",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Black",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Mustard",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cu-001-1.jpg",
+    "cu-001-2.jpg",
+    "cu-001-3.jpg",
+    "cu-001-4.jpg",
+    "cu-001-5.jpg",
+    "cu-001-6.jpg",
+    "cu-001-7.jpg",
+    "cu-001-8.jpg",
+    "cu-001-9.jpg",
+    "cu-001-10.jpg"
+   ]
+  },
+  {
+   "sku": "CU-002",
+   "category": "curtains",
+   "name": "Floral Spike Print Velvet Curtain",
+   "description": "Velvet-touch curtain with a floral top, spike-pattern fade and floral border. Rich and elegant.\n\nReady-made curtain. Size: to be confirmed.",
+   "fabric": null,
+   "attributes": {},
+   "variants": [
+    {
+     "size": null,
+     "color": "Navy/Cream",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Black/Grey",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Navy/Mustard",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Black/Beige",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cu-002-1.jpg",
+    "cu-002-2.jpg",
+    "cu-002-3.jpg",
+    "cu-002-4.jpg",
+    "cu-002-5.jpg",
+    "cu-002-6.jpg",
+    "cu-002-7.jpg",
+    "cu-002-8.jpg",
+    "cu-002-9.jpg",
+    "cu-002-10.jpg"
+   ]
+  },
+  {
+   "sku": "CU-003",
+   "category": "curtains",
+   "name": "Navy Floral Ombre Velvet Curtain",
+   "description": "Navy velvet curtain with a delicate floral print fading into a brown ombre. Pairs beautifully with a sheer.\n\nReady-made curtain. Size: to be confirmed.",
+   "fabric": null,
+   "attributes": {},
+   "variants": [
+    {
+     "size": null,
+     "color": "Navy/Brown",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cu-003-1.jpg"
+   ]
+  },
+  {
+   "sku": "CU-004",
+   "category": "curtains",
+   "name": "Geometric Squares Ombre Curtain",
+   "description": "Navy velvet curtain with a speckle fade and geometric squares. Modern and striking.\n\nReady-made curtain. Size: to be confirmed.",
+   "fabric": null,
+   "attributes": {},
+   "variants": [
+    {
+     "size": null,
+     "color": "Navy/Beige",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cu-004-1.jpg",
+    "cu-004-2.jpg"
+   ]
+  },
+  {
+   "sku": "CU-005",
+   "category": "curtains",
+   "name": "Abstract Splash Curtain",
+   "description": "Curtain with an abstract splash band. Contemporary art-inspired look.\n\nReady-made curtain. Size: to be confirmed.",
+   "fabric": null,
+   "attributes": {},
+   "variants": [
+    {
+     "size": null,
+     "color": "Blue-Grey/Charcoal",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Peach/Brown",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cu-005-1.jpg",
+    "cu-005-2.jpg"
+   ]
+  },
+  {
+   "sku": "CU-006",
+   "category": "curtains",
+   "name": "Palm Leaf Print Curtain",
+   "description": "Beige curtain with an all-over black palm leaf print. Fresh tropical style.\n\nReady-made curtain. Size: to be confirmed.",
+   "fabric": null,
+   "attributes": {},
+   "variants": [
+    {
+     "size": null,
+     "color": "Beige/Black",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cu-006-1.jpg"
+   ]
+  },
+  {
+   "sku": "CU-007",
+   "category": "curtains",
+   "name": "Gold Speckle Curtain",
+   "description": "Gold curtain with a black speckle top. A rich, glamorous look.\n\nReady-made curtain. Size: to be confirmed.",
+   "fabric": null,
+   "attributes": {},
+   "variants": [
+    {
+     "size": null,
+     "color": "Gold/Black",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cu-007-1.jpg"
+   ]
+  },
+  {
+   "sku": "CU-008",
+   "category": "curtains",
+   "name": "Gold Vein Print Velvet Curtain",
+   "description": "Navy velvet curtain with flowing gold vein lines. Luxurious and modern.\n\nReady-made curtain. Size: to be confirmed.",
+   "fabric": null,
+   "attributes": {},
+   "variants": [
+    {
+     "size": null,
+     "color": "Navy/Gold",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cu-008-1.jpg"
+   ]
+  },
+  {
+   "sku": "CU-009",
+   "category": "curtains",
+   "name": "Gold Leaf Vine Curtain",
+   "description": "Brown curtain with gold leaf vines fading to a golden base. Warm and elegant.\n\nReady-made curtain. Size: to be confirmed.",
+   "fabric": null,
+   "attributes": {},
+   "variants": [
+    {
+     "size": null,
+     "color": "Brown/Gold",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cu-009-1.jpg"
+   ]
+  },
+  {
+   "sku": "CU-010",
+   "category": "curtains",
+   "name": "Tree Branch Print Curtain",
+   "description": "Curtain with a tree-branch silhouette print. Artistic, nature-inspired design.\n\nReady-made curtain. Size: to be confirmed.",
+   "fabric": null,
+   "attributes": {},
+   "variants": [
+    {
+     "size": null,
+     "color": "Black/White",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Peach/Black",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cu-010-1.jpg"
+   ]
+  },
+  {
+   "sku": "CU-011",
+   "category": "curtains",
+   "name": "Ombre Curtain",
+   "description": "Smooth colour-fade ombre curtain. Clean, modern and easy to match.\n\nReady-made curtain. Size: to be confirmed.",
+   "fabric": null,
+   "attributes": {},
+   "variants": [
+    {
+     "size": null,
+     "color": "Brown",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Rust",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Grey",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Black/White",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Green",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Navy",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cu-011-1.jpg",
+    "cu-011-2.jpg",
+    "cu-011-3.jpg",
+    "cu-011-4.jpg",
+    "cu-011-5.jpg",
+    "cu-011-6.jpg",
+    "cu-011-7.jpg",
+    "cu-011-8.jpg",
+    "cu-011-9.jpg"
+   ]
+  },
+  {
+   "sku": "CU-012",
+   "category": "curtains",
+   "name": "Diamond Border Curtain",
+   "description": "White curtain with an embroidered diamond border and coloured base. Elegant two-tone design.\n\nReady-made curtain. Size: to be confirmed.",
+   "fabric": null,
+   "attributes": {},
+   "variants": [
+    {
+     "size": null,
+     "color": "Gold",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Blue",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Black",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Purple",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Teal",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Pink",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Magenta",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cu-012-1.jpg",
+    "cu-012-2.jpg",
+    "cu-012-3.jpg",
+    "cu-012-4.jpg",
+    "cu-012-5.jpg",
+    "cu-012-6.jpg",
+    "cu-012-7.jpg",
+    "cu-012-8.jpg"
+   ]
+  },
+  {
+   "sku": "CU-013",
+   "category": "curtains",
+   "name": "Brushstroke Ombre Curtain",
+   "description": "Cream curtain with a bold brushstroke colour band. Modern art for your windows.\n\nReady-made curtain. Size: to be confirmed.",
+   "fabric": null,
+   "attributes": {},
+   "variants": [
+    {
+     "size": null,
+     "color": "Magenta/Gold",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Black/Rust",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Grey",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Navy/Gold",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Olive",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cu-013-1.jpg",
+    "cu-013-2.jpg",
+    "cu-013-3.jpg",
+    "cu-013-4.jpg",
+    "cu-013-5.jpg"
+   ]
+  },
+  {
+   "sku": "CU-014",
+   "category": "curtains",
+   "name": "Royal Embroidered Velvet Curtain",
+   "description": "Velvet curtain with rich gold embroidery. Royal look for drawing rooms and formal spaces.\n\nReady-made curtain. Size: to be confirmed.",
+   "fabric": null,
+   "attributes": {},
+   "variants": [
+    {
+     "size": null,
+     "color": "Black",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Teal",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Maroon",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Coral",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Purple",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Royal Blue",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Grey",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Green",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Pink",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Brown",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cu-014-1.jpg",
+    "cu-014-2.jpg",
+    "cu-014-3.jpg",
+    "cu-014-4.jpg",
+    "cu-014-5.jpg",
+    "cu-014-6.jpg",
+    "cu-014-7.jpg",
+    "cu-014-8.jpg",
+    "cu-014-9.jpg",
+    "cu-014-10.jpg",
+    "cu-014-11.jpg"
+   ]
+  },
+  {
+   "sku": "CU-016",
+   "category": "curtains",
+   "name": "Cut-Work Tab Textured Curtain",
+   "description": "Textured curtain with decorative cut-work tabs at the top. A premium, designer finish.\n\nReady-made curtain. Size: to be confirmed.",
+   "fabric": null,
+   "attributes": {},
+   "variants": [
+    {
+     "size": null,
+     "color": "Red",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cu-016-1.jpg"
+   ]
+  },
+  {
+   "sku": "CU-017",
+   "category": "curtains",
+   "name": "Sage Curtain with Leaf Print Sheer",
+   "description": "Sage green curtains paired with a leaf-print sheer. A fresh, elegant layered look.\n\nCurtain + sheer set. Size: to be confirmed.",
+   "fabric": null,
+   "attributes": {},
+   "variants": [
+    {
+     "size": null,
+     "color": "Sage Green",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "cu-017-1.jpg"
+   ]
+  },
+  {
+   "sku": "FB-001",
+   "category": "curtain-upholstery-fabric",
+   "name": "Marble Print Fabric (Design 914)",
+   "description": "Fabric with a marble print and metallic accents. Ideal for curtains, cushions and upholstery.\n\n54\" width. Sold per metre.",
+   "fabric": null,
+   "attributes": {
+    "dimensions": "54\" width"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Red",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Mustard",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Royal Blue",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Olive",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Black",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Gold",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Brown",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Khaki",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Cream",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "fb-001-1.jpg"
+   ]
+  },
+  {
+   "sku": "FB-002",
+   "category": "curtain-upholstery-fabric",
+   "name": "Plain Velvet Fabric",
+   "description": "Soft plain velvet with a rich sheen. Perfect for curtains, sofas and cushions.\n\nSold per metre.",
+   "fabric": null,
+   "attributes": {
+    "dimensions": "Sold per metre"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Gold",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Grey",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Beige",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Silver",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Khaki",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Cream",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Teal",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Maroon",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Charcoal",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Navy",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Brown",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Royal Blue",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Camel",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "fb-002-1.jpg"
+   ]
+  },
+  {
+   "sku": "FB-003",
+   "category": "curtain-upholstery-fabric",
+   "name": "Embroidered Velvet Fabric",
+   "description": "Velvet fabric with ornate gold embroidery and beadwork. For luxury curtains and furnishing.\n\nSold per metre.",
+   "fabric": null,
+   "attributes": {
+    "dimensions": "Sold per metre"
+   },
+   "variants": [
+    {
+     "size": null,
+     "color": "Beige",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Maroon",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Brown",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Gold",
+     "stock": 10
+    },
+    {
+     "size": null,
+     "color": "Mauve",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "fb-003-1.jpg",
+    "fb-003-2.jpg"
+   ]
+  },
+  {
+   "sku": "SC-001",
+   "category": "shower-curtains",
+   "name": "Brush Stroke Shower Curtain",
+   "description": "Navy and white shower curtain with a brush-stroke design. Modern and water-resistant.\n\nStandard size.",
+   "fabric": "Polyester",
+   "attributes": {},
+   "variants": [
+    {
+     "size": null,
+     "color": "Navy/White",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "sc-001-1.jpg"
+   ]
+  },
+  {
+   "sku": "SC-002",
+   "category": "shower-curtains",
+   "name": "Cherry Blossom Shower Curtain",
+   "description": "Red shower curtain with a cascading cherry blossom print. Brightens any bathroom.\n\nStandard size.",
+   "fabric": "Polyester",
+   "attributes": {},
+   "variants": [
+    {
+     "size": null,
+     "color": "Red",
+     "stock": 10
+    }
+   ],
+   "images": [
+    "sc-002-1.jpg",
+    "sc-002-2.jpg"
+   ]
+  }
+ ]
+}

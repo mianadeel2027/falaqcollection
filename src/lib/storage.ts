@@ -79,3 +79,26 @@ export async function storeImage(file: File, folder = "products"): Promise<strin
   await writeFile(dest, buf);
   return `/uploads/${name}`;
 }
+
+/**
+ * Stores an image that is already reachable at a public URL (used by the catalog import).
+ * With Cloudinary configured, Cloudinary fetches the file itself; otherwise the URL is kept as is.
+ */
+export async function storeImageFromUrl(origin: string, filePath: string, folder = "products"): Promise<string> {
+  if (!cloudinaryConfigured() || !origin) return filePath;
+  const fileUrl = `${origin}${filePath}`;
+  const cloud = process.env.CLOUDINARY_CLOUD_NAME!;
+  const timestamp = Math.floor(Date.now() / 1000).toString();
+  const fullFolder = `${process.env.CLOUDINARY_FOLDER ?? "falaq"}/${folder}`;
+  const signature = createHash("sha1").update(`folder=${fullFolder}&timestamp=${timestamp}${process.env.CLOUDINARY_API_SECRET}`).digest("hex");
+  const form = new FormData();
+  form.set("file", fileUrl);
+  form.set("api_key", process.env.CLOUDINARY_API_KEY!);
+  form.set("timestamp", timestamp);
+  form.set("folder", fullFolder);
+  form.set("signature", signature);
+  const res = await fetch(`https://api.cloudinary.com/v1_1/${cloud}/image/upload`, { method: "POST", body: form });
+  const json = (await res.json()) as { secure_url?: string; error?: { message: string } };
+  if (!res.ok || !json.secure_url) throw new Error(`Image upload failed: ${json.error?.message ?? res.status}`);
+  return json.secure_url;
+}
