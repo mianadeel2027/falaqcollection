@@ -1,6 +1,6 @@
 "use client";
 import { submitTo } from "@/lib/submit";
-import { useActionState } from "react";
+import { useActionState, useEffect, useRef } from "react";
 import { saveBanner, addInstagramPost, saveTestimonial, type AdminState } from "@/app/admin/actions";
 
 function Msg({ s }: { s: AdminState }) {
@@ -9,27 +9,36 @@ function Msg({ s }: { s: AdminState }) {
   return <span className={`text-sm ${s.ok ? "text-success" : "text-danger"}`} role="status">{err ?? s.message}</span>;
 }
 
-type Banner = { id: string; placement: string; title: string; subtitle: string | null; ctaLabel: string | null; ctaHref: string | null; cta2Label: string | null; cta2Href: string | null; isActive: boolean };
+type Banner = { id: string; placement: string; title: string; subtitle: string | null; ctaLabel: string | null; ctaHref: string | null; cta2Label?: string | null; cta2Href?: string | null; sortOrder: number; isActive: boolean };
 
-export function BannerForm({ b }: { b: Banner }) {
+/** Edit a hero slide / promo banner, or add a new one when `b` is not given. */
+export function BannerForm({ b, placement = "HERO" }: { b?: Banner; placement?: "HERO" | "PROMO" }) {
   const [s, action, pending] = useActionState<AdminState, FormData>(saveBanner, {});
-  const id = (n: string) => `${b.id}-${n}`;
+  const form = useRef<HTMLFormElement>(null);
+  const key = b?.id ?? `new-${placement}`;
+  const id = (n: string) => `${key}-${n}`;
+  const kind = (b?.placement ?? placement) as "HERO" | "PROMO";
+  useEffect(() => {
+    if (s.ok && !b) form.current?.reset();
+  }, [s, b]);
   return (
-    <form onSubmit={submitTo(action)} className="grid gap-3 sm:grid-cols-2">
-      <input type="hidden" name="id" value={b.id} />
-      <div className="sm:col-span-2"><label className="label" htmlFor={id("t")}>Headline</label><input id={id("t")} name="title" defaultValue={b.title} className="input" /></div>
-      <div className="sm:col-span-2"><label className="label" htmlFor={id("s")}>Subheading</label><textarea id={id("s")} name="subtitle" rows={2} defaultValue={b.subtitle ?? ""} className="input py-2" /></div>
-      <div><label className="label" htmlFor={id("cl")}>Button label</label><input id={id("cl")} name="ctaLabel" defaultValue={b.ctaLabel ?? ""} className="input" /></div>
-      <div><label className="label" htmlFor={id("ch")}>Button link</label><input id={id("ch")} name="ctaHref" defaultValue={b.ctaHref ?? ""} placeholder="/collections/ladies-suits" className="input" /></div>
-      {b.placement === "HERO" && (
-        <>
-          <div><label className="label" htmlFor={id("cl2")}>Second button label</label><input id={id("cl2")} name="cta2Label" defaultValue={b.cta2Label ?? ""} className="input" /></div>
-          <div><label className="label" htmlFor={id("ch2")}>Second button link</label><input id={id("ch2")} name="cta2Href" defaultValue={b.cta2Href ?? ""} className="input" /></div>
-        </>
-      )}
-      <div><label className="label" htmlFor={id("img")}>Background photo (replace)</label><input id={id("img")} type="file" name="image" accept="image/jpeg,image/png,image/webp" className="text-sm" /><p className="mt-1 text-xs text-muted">Wide photo, at least 1920×1080.</p></div>
-      <label className="flex items-center gap-2 self-end text-sm"><input type="checkbox" name="isActive" defaultChecked={b.isActive} className="size-4 accent-plum" /> Show on homepage</label>
-      <div className="flex items-center gap-3 sm:col-span-2"><button disabled={pending} className="btn-primary">{pending ? "Saving…" : "Save banner"}</button><Msg s={s} /></div>
+    <form ref={form} onSubmit={submitTo(action)} className="grid gap-3 sm:grid-cols-2">
+      {b && <input type="hidden" name="id" value={b.id} />}
+      <input type="hidden" name="placement" value={kind} />
+      <div className="sm:col-span-2"><label className="label" htmlFor={id("t")}>Headline</label><input id={id("t")} name="title" defaultValue={b?.title ?? ""} placeholder={kind === "HERO" ? "Elegance in Every Thread" : "A little luxury for every home"} className="input" />{s.errors?.title && <p className="text-sm text-danger">{s.errors.title}</p>}</div>
+      <div className="sm:col-span-2"><label className="label" htmlFor={id("s")}>Subheading</label><textarea id={id("s")} name="subtitle" rows={2} defaultValue={b?.subtitle ?? ""} placeholder={kind === "HERO" ? "Discover timeless fashion & comfort" : ""} className="input py-2" /></div>
+      <div><label className="label" htmlFor={id("cl")}>Button text</label><input id={id("cl")} name="ctaLabel" defaultValue={b?.ctaLabel ?? ""} placeholder="Shop the collection" className="input" /></div>
+      <div><label className="label" htmlFor={id("ch")}>Button link</label><input id={id("ch")} name="ctaHref" defaultValue={b?.ctaHref ?? ""} placeholder="/shop or /collections/curtains" className="input" />{s.errors?.ctaHref && <p className="text-sm text-danger">{s.errors.ctaHref}</p>}</div>
+      <div>
+        <label className="label" htmlFor={id("img")}>Photo {b && <span className="font-normal text-muted">(choose to replace)</span>}</label>
+        <input id={id("img")} type="file" name="image" accept="image/jpeg,image/png,image/webp" className="text-sm" />
+        <p className="mt-1 text-xs text-muted">{kind === "HERO" ? "Portrait photo works best (shown in an arch), at least 800×1000." : "Wide photo, at least 1200×750."}</p>
+      </div>
+      <div className="grid grid-cols-2 gap-3">
+        {kind === "HERO" && <div><label className="label" htmlFor={id("o")}>Slide order</label><input id={id("o")} name="sortOrder" type="number" min={0} max={99} defaultValue={b?.sortOrder ?? 0} className="input" /></div>}
+        <label className="flex items-center gap-2 self-end pb-3 text-sm"><input type="checkbox" name="isActive" defaultChecked={b?.isActive ?? true} className="size-4 accent-plum" /> Show on homepage</label>
+      </div>
+      <div className="flex items-center gap-3 sm:col-span-2"><button disabled={pending} className="btn-primary">{pending ? "Saving…" : b ? "Save" : kind === "HERO" ? "Add slide" : "Add banner"}</button><Msg s={s} /></div>
     </form>
   );
 }

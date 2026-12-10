@@ -94,7 +94,7 @@ export default function CheckoutForm({ paymentOptions, provinces }: { paymentOpt
         </section>
       </div>
 
-      <aside className="card h-fit p-5 sm:p-6 lg:sticky lg:top-36">
+      <aside className="card h-fit p-5 sm:p-6 lg:sticky lg:top-44">
         <h2 className="font-display text-2xl font-semibold text-plum">Your order</h2>
         <ul className="mt-4 max-h-80 space-y-4 overflow-y-auto">
           {(data?.lines ?? []).map((l) => (

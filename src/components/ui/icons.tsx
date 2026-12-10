@@ -2,7 +2,7 @@ export {
   Search, User, Heart, ShoppingBag, Menu, X, ChevronRight, ChevronLeft, ChevronDown, Star, Truck, ShieldCheck, BadgeCheck,
   Wallet, Headphones, Minus, Plus, Trash2, Eye, Mail, Phone, MapPin, SlidersHorizontal, Check,
   Package, ZoomIn, RotateCcw, LogOut, LayoutDashboard, Tags, ClipboardList, Users, Settings, BarChart3, Image as ImageIcon,
-  MessageSquareQuote, Printer, AlertTriangle, ExternalLink, Pencil, Upload, ArrowUp, ArrowDown, Newspaper, Globe, Rss,
+  MessageSquareQuote, Printer, AlertTriangle, ExternalLink, Pencil, Upload, ArrowUp, ArrowDown, Newspaper, ArrowRight, House, Sparkles, Banknote, Globe, Rss,
 } from "lucide-react";
 
 export function WhatsAppIcon({ className = "size-6" }: { className?: string }) {

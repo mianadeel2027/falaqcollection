@@ -12,8 +12,8 @@ export default function ProductCard({ p, priority = false, showActions = true }:
   const img = p.images[0];
   const hover = p.images[1];
   return (
-    <article className="group relative flex flex-col">
-      <div className="relative aspect-[4/5] overflow-hidden rounded-card bg-rose-soft">
+    <article className="group relative flex h-full flex-col overflow-hidden rounded-lg border border-line/80 bg-white transition-shadow duration-300 hover:shadow-soft">
+      <div className="relative aspect-[4/5] overflow-hidden bg-rose-soft">
         <Link href={`/products/${p.slug}`} aria-label={p.name} className="absolute inset-0">
           {img && (
             <Img src={img.url} alt={img.alt ?? p.name} fill priority={priority} sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw" className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]" />
@@ -29,9 +29,9 @@ export default function ProductCard({ p, priority = false, showActions = true }:
         </div>
         <WishlistButton productId={p.id} name={p.name} className="absolute top-2 right-2" />
       </div>
-      <div className="flex flex-1 flex-col pt-3">
-        <p className="text-[11px] tracking-[0.18em] text-muted uppercase">{p.category.name}</p>
-        <h3 className="mt-1 line-clamp-2 text-[15px] leading-snug font-medium">
+      <div className="flex flex-1 flex-col p-3 sm:p-4">
+        <p className="truncate text-[10px] tracking-[0.16em] text-gold-deep uppercase sm:text-[11px]">{p.category.name}</p>
+        <h3 className="mt-1 line-clamp-2 min-h-[2.5em] font-display text-[17px] leading-tight font-semibold text-charcoal sm:text-lg">
           <Link href={`/products/${p.slug}`} className="hover:text-plum">{p.name}</Link>
         </h3>
         <div className="mt-1.5"><Price price={p.price} salePrice={p.salePrice} /></div>

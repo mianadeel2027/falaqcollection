@@ -74,7 +74,7 @@ export default function CartView() {
         {loading && !data && <li className="py-10 text-center text-muted">Loading your cart…</li>}
       </ul>
 
-      <aside className="card h-fit p-6 lg:sticky lg:top-36">
+      <aside className="card h-fit p-6 lg:sticky lg:top-44">
         <h2 className="font-display text-2xl font-semibold text-plum">Order summary</h2>
         <div className="mt-5">{data && <Totals subtotal={data.subtotal} deliveryFee={data.deliveryFee} total={data.total} threshold={data.freeDeliveryThreshold} />}</div>
         {hasProblem && <p className="mt-4 text-sm text-danger">Please adjust the items marked above before checkout.</p>}

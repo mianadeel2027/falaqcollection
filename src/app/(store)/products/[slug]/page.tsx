@@ -83,7 +83,7 @@ export default async function ProductPage({ params }: Props) {
         </div>
       </div>
 
-      <section id="reviews" className="mt-16 scroll-mt-28 border-t border-line pt-12" aria-labelledby="reviews-title">
+      <section id="reviews" className="mt-16 scroll-mt-28 lg:scroll-mt-44 border-t border-line pt-12" aria-labelledby="reviews-title">
         <div className="grid gap-10 lg:grid-cols-[300px_1fr]">
           <div>
             <h2 id="reviews-title" className="section-title">Customer reviews</h2>

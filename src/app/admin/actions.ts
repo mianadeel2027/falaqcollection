@@ -10,6 +10,7 @@ import { syncProductDerived, recomputeRating } from "@/lib/catalog";
 import { restockOrder } from "@/lib/orders";
 import { ORDER_STATUSES, PAYMENT_STATUSES } from "@/lib/constants";
 import { fieldErrors } from "@/lib/validation";
+import { BRAND_THEME, HEX } from "@/lib/theme";
 import { SOCIAL_PLATFORMS, MAX_SOCIAL_LINKS, type SocialLink } from "@/lib/social";
 
 export type AdminState = {
@@ -162,6 +163,7 @@ const categorySchema = z.object({
   seoDesc: optStr(170),
   sortOrder: z.coerce.number().int().min(0).max(999).default(0),
   isActive: bool,
+  showOnHome: bool,
 });
 
 export async function saveCategory(_prev: AdminState, fd: FormData): Promise<AdminState> {
@@ -243,16 +245,19 @@ export async function moderateReview(fd: FormData) {
 /* ---------------- Banners & Instagram ---------------- */
 
 const bannerSchema = z.object({
-  id: z.string().min(1),
-  title: str(120).min(2),
+  id: z.string().optional().transform((v) => v || null),
+  placement: z.enum(["HERO", "PROMO"]).default("HERO"),
+  title: str(120).min(2, "Write a headline"),
   subtitle: optStr(300),
   ctaLabel: optStr(40),
   ctaHref: url,
   cta2Label: optStr(40),
   cta2Href: url,
+  sortOrder: z.coerce.number().int().min(0).max(99).default(0),
   isActive: bool,
 });
 
+/** Creates (no id) or updates a hero slide / promo banner. */
 export async function saveBanner(_prev: AdminState, fd: FormData): Promise<AdminState> {
   await requireAdmin();
   const parsed = bannerSchema.safeParse(Object.fromEntries(fd));
@@ -263,10 +268,61 @@ export async function saveBanner(_prev: AdminState, fd: FormData): Promise<Admin
   } catch (e) {
     return { message: (e as Error).message };
   }
-  const { id, ...data } = parsed.data;
-  await db.banner.update({ where: { id }, data: { ...data, ...(image ? { image } : {}) } });
+  const { id, placement, ...data } = parsed.data;
+  if (id) await db.banner.update({ where: { id }, data: { ...data, ...(image ? { image } : {}) } });
+  else await db.banner.create({ data: { ...data, placement, ...(image ? { image } : {}) } });
   revalidatePath("/", "layout");
-  return { ok: true, message: "Banner saved." };
+  return { ok: true, message: id ? "Saved." : "Added." };
+}
+
+export async function deleteBanner(fd: FormData) {
+  await requireAdmin();
+  await db.banner.delete({ where: { id: String(fd.get("id")) } });
+  revalidatePath("/", "layout");
+}
+
+const hex = z.string().trim().regex(HEX, "Pick a colour");
+const homeSchema = z.object({
+  themePrimary: hex,
+  themeAccent: hex,
+  themeBackground: hex,
+  themeText: hex,
+  homeFeaturedOn: bool,
+  homeFeaturedTitle: str(60).min(2, "Write a title"),
+  homeSaleOn: bool,
+  homeSaleTitle: str(60).min(2, "Write a title"),
+  homeNewOn: bool,
+  homeNewTitle: str(60).min(2, "Write a title"),
+  homeSectionCount: z.coerce.number().int().min(4).max(16),
+});
+
+/** Homepage look: logo, theme colours and product sections. */
+export async function saveHomeSettings(_prev: AdminState, fd: FormData): Promise<AdminState> {
+  await requireAdmin();
+  const resetTheme = fd.get("resetTheme") === "on";
+  const parsed = homeSchema.safeParse(Object.fromEntries(fd));
+  if (!parsed.success) return { errors: fieldErrors(parsed.error), message: "Please fix the highlighted fields." };
+  let logoUrl: string | undefined;
+  try {
+    logoUrl = (await uploadAll(fd.getAll("logo"), "brand"))[0];
+  } catch (e) {
+    return { message: (e as Error).message };
+  }
+  const removeLogo = fd.get("removeLogo") === "on";
+  const data = { ...parsed.data, ...(resetTheme ? BRAND_THEME : {}), ...(logoUrl ? { logoUrl } : removeLogo ? { logoUrl: null } : {}) };
+  await db.setting.update({ where: { id: "store" }, data });
+  revalidatePath("/", "layout");
+  return { ok: true, message: "Homepage settings saved." };
+}
+
+/** Which categories appear as tiles on the homepage. */
+export async function saveHomeCategories(_prev: AdminState, fd: FormData): Promise<AdminState> {
+  await requireAdmin();
+  const on = new Set(fd.getAll("show").map(String));
+  const all = await db.category.findMany({ select: { id: true } });
+  await db.$transaction(all.map((c) => db.category.update({ where: { id: c.id }, data: { showOnHome: on.has(c.id) } })));
+  revalidatePath("/", "layout");
+  return { ok: true, message: "Homepage categories saved." };
 }
 
 export async function addInstagramPost(_prev: AdminState, fd: FormData): Promise<AdminState> {
