@@ -11,13 +11,14 @@ import { toWaNumber } from "@/lib/format";
 import { buildNav } from "@/lib/nav";
 import { themeCss } from "@/lib/theme";
 import MobileTabBar from "@/components/store/MobileTabBar";
+import { readSocialLinks } from "@/lib/social";
 
 export default async function StoreLayout({ children }: { children: React.ReactNode }) {
   const [s, categories] = await Promise.all([getSettings(), getNavCategories()]);
   const nav = buildNav(categories);
   const theme = themeCss(s);
   const url = siteUrl();
-  const sameAs = [s.facebookUrl, s.instagramUrl, s.tiktokUrl, s.youtubeUrl].filter(Boolean);
+  const sameAs = readSocialLinks(s.socialLinks).filter((l) => l.platform !== "whatsapp" && l.platform !== "other").map((l) => l.url);
   return (
     <StoreProvider>
       {theme && <style>{theme}</style>}
@@ -29,7 +30,7 @@ export default async function StoreLayout({ children }: { children: React.ReactN
       <main id="main" className="pb-16 lg:pb-0">{children}</main>
       <Footer s={s} categories={categories} />
       <MobileTabBar />
-      <WhatsAppFab number={s.whatsappNumber ? toWaNumber(s.whatsappNumber) : null} siteUrl={url} />
+      <WhatsAppFab number={s.whatsappNumber ? toWaNumber(s.whatsappNumber) : null} siteUrl={url} storeName={s.storeName} greeting={s.whatsappGreeting} />
       <Analytics gaId={s.gaMeasurementId} pixelId={s.metaPixelId} />
       <JsonLd
         data={{

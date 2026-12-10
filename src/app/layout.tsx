@@ -22,7 +22,14 @@ export async function generateMetadata(): Promise<Metadata> {
     applicationName: s.storeName,
     openGraph: { type: "website", siteName: s.storeName, locale: "en_PK", images: [{ url: "/brand/og-default.png", width: 1200, height: 630 }] },
     twitter: { card: "summary_large_image" },
-    verification: s.gscVerification ? { google: s.gscVerification } : undefined,
+    verification: {
+      ...(s.gscVerification ? { google: s.gscVerification } : {}),
+      other: {
+        ...(s.bingVerification ? { "msvalidate.01": s.bingVerification } : {}),
+        ...(s.facebookDomainVerification ? { "facebook-domain-verification": s.facebookDomainVerification } : {}),
+        ...(s.pinterestVerification ? { "p:domain_verify": s.pinterestVerification } : {}),
+      },
+    },
   };
 }
 
