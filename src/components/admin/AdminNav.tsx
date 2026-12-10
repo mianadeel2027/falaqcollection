@@ -2,13 +2,14 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { LayoutDashboard, ClipboardList, Package, Tags, Users, MessageSquareQuote, ImageIcon, Settings, BarChart3, Newspaper, Menu, X, ExternalLink, Star } from "@/components/ui/icons";
+import { LayoutDashboard, ClipboardList, Package, Tags, Users, MessageSquareQuote, ImageIcon, Settings, BarChart3, Newspaper, Menu, X, ExternalLink, Star, Upload } from "@/components/ui/icons";
 
 const items = [
   { href: "/admin", label: "Dashboard", Icon: LayoutDashboard },
   { href: "/admin/orders", label: "Orders", Icon: ClipboardList },
   { href: "/admin/products", label: "Products", Icon: Package },
   { href: "/admin/categories", label: "Categories", Icon: Tags },
+  { href: "/admin/import", label: "Import products", Icon: Upload },
   { href: "/admin/customers", label: "Customers", Icon: Users },
   { href: "/admin/reviews", label: "Product reviews", Icon: Star },
   { href: "/admin/content", label: "Homepage content", Icon: ImageIcon },

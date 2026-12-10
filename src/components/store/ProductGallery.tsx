@@ -12,7 +12,7 @@ export default function ProductGallery({ images, name }: { images: { url: string
   const go = (d: number) => setActive((i) => (i + d + list.length) % list.length);
 
   return (
-    <div className="flex flex-col-reverse gap-3 md:flex-row">
+    <div className="flex min-w-0 flex-col-reverse gap-3 md:flex-row">
       {list.length > 1 && (
         <ul className="no-scrollbar flex gap-2 overflow-x-auto md:w-20 md:flex-col md:overflow-visible" aria-label="Product images">
           {list.map((img, i) => (
