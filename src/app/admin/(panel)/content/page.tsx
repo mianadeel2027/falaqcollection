@@ -33,7 +33,7 @@ export default async function ContentAdmin() {
       <div className="space-y-6">
         <Card title="Hero slider">
           <p className="mb-4 text-sm text-muted">
-            {hero.length ? "Slides show in order (lowest number first)." : "No slides yet: the homepage shows automatic slides made from your category photos. Add a slide to use your own photo and text."}
+            {hero.length ? "Slides show in order (lowest number first)." : "No slides yet: the homepage shows the 3 built-in Falaq slides. Add a slide to use your own photo and text instead."}
           </p>
           <div className="space-y-6">
             {hero.map((b, i) => (
