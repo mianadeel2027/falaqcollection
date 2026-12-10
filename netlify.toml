@@ -1,7 +1,16 @@
 [build]
   # Applies pending database migrations, then builds the Next.js app.
-  command = "npx prisma migrate deploy && npm run build"
+  # The resolve step clears a one-time failed record of the homepage_controls migration
+  # (it is safe to re-run; it does nothing once that migration is applied).
+  command = "(npx prisma migrate resolve --rolled-back 20261210091000_homepage_controls || true) && npx prisma migrate deploy && npm run build"
   publish = ".next"
+
+# Deploy previews and branch deploys share the live database, so they must not run migrations.
+[context.deploy-preview]
+  command = "npm run build"
+
+[context.branch-deploy]
+  command = "npm run build"
 
 [build.environment]
   NODE_VERSION = "22"
