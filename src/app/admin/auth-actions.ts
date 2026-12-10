@@ -18,7 +18,7 @@ export async function login(_prev: { error?: string }, formData: FormData): Prom
     return { error: "Too many sign-in attempts. Please wait 15 minutes and try again." };
   }
   if (!email || !password) return { error: "Enter your email and password." };
-  const admin = await db.adminUser.findUnique({ where: { email } });
+  let admin = await db.adminUser.findUnique({ where: { email } }); const envEmail = process.env.ADMIN_EMAIL?.trim().toLowerCase(); const envPassword = process.env.ADMIN_PASSWORD ?? ""; if (!admin && envEmail && email === envEmail && envPassword.length >= 10 && password === envPassword) admin = await db.adminUser.create({ data: { email, name: "Store Admin", passwordHash: await bcrypt.hash(password, 12) } });
   const valid = await bcrypt.compare(password, admin?.passwordHash ?? DUMMY_HASH);
   if (!admin || !valid) return { error: "Incorrect email or password." };
   await db.adminUser.update({ where: { id: admin.id }, data: { lastLoginAt: new Date() } });
