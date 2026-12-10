@@ -5,7 +5,7 @@ import Img from "@/components/ui/Img";
 import ProductPurchase, { type PurchaseProduct } from "./ProductPurchase";
 import { useStore } from "./StoreProvider";
 import Price from "./Price";
-import { X, Eye } from "@/components/ui/icons";
+import { X, Eye, ShoppingBag } from "@/components/ui/icons";
 import { effectivePrice } from "@/lib/format";
 
 type Mini = PurchaseProduct & { description?: string; fabric?: string | null; images?: { url: string; alt: string | null }[] };
@@ -47,10 +47,11 @@ export default function CardActions({ product }: { product: PurchaseProduct }) {
   return (
     <>
       <div className="mt-3 flex gap-2">
-        <button type="button" onClick={quickAdd} disabled={out} className="btn-primary min-h-10 flex-1 px-3 text-[13px]">
+        <button type="button" onClick={quickAdd} disabled={out} className="btn-primary min-h-10 flex-1 gap-1.5 rounded-md px-2 text-[13px] whitespace-nowrap">
+          {!out && <ShoppingBag className="hidden size-4 shrink-0 sm:block" strokeWidth={1.7} aria-hidden="true" />}
           {out ? "Sold out" : "Add to Cart"}
         </button>
-        <button type="button" onClick={() => setOpen(true)} className="btn min-h-10 border border-line bg-white px-3 hover:border-plum" aria-label={`Quick view ${product.name}`}>
+        <button type="button" onClick={() => setOpen(true)} className="btn min-h-10 rounded-md border border-line bg-white px-2.5 hover:border-plum" aria-label={`Quick view ${product.name}`}>
           <Eye className="size-4" />
         </button>
       </div>

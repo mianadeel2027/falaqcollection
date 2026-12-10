@@ -140,7 +140,7 @@ export async function getFacets(base: Pick<ListingFilters, "category" | "newOnly
 }
 
 export const getNavCategories = cache(() =>
-  db.category.findMany({ where: { isActive: true }, orderBy: { sortOrder: "asc" }, select: { id: true, name: true, slug: true, image: true, description: true } }),
+  db.category.findMany({ where: { isActive: true }, orderBy: { sortOrder: "asc" }, select: { id: true, name: true, slug: true, kind: true, image: true, description: true, showOnHome: true } }),
 );
 
 export const getProductBySlug = cache((slug: string) =>

@@ -57,6 +57,8 @@ model Category {
   seoDesc     String?
   sortOrder   Int          @default(0)
   isActive    Boolean      @default(true)
+  /// Show as a tile in the homepage "shop by category" row
+  showOnHome  Boolean      @default(true)
   products    Product[]
   createdAt   DateTime     @default(now())
   updatedAt   DateTime     @updatedAt
@@ -292,5 +294,18 @@ model Setting {
   gaMeasurementId       String?
   gscVerification       String?
   metaPixelId           String?
+  /// Store-front theme colours (hex). Defaults are the Falaq brand palette.
+  themePrimary          String   @default("#753E50")
+  themeAccent           String   @default("#C6A16A")
+  themeBackground       String   @default("#F8F4ED")
+  themeText             String   @default("#39302F")
+  /// Homepage product sections: on/off, title and how many products
+  homeFeaturedOn        Boolean  @default(true)
+  homeFeaturedTitle     String   @default("Curated for You")
+  homeSaleOn            Boolean  @default(true)
+  homeSaleTitle         String   @default("Top Sale")
+  homeNewOn             Boolean  @default(true)
+  homeNewTitle          String   @default("New Arrivals")
+  homeSectionCount      Int      @default(8)
   updatedAt             DateTime @updatedAt
 }
