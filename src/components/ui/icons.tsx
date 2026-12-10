@@ -2,7 +2,7 @@ export {
   Search, User, Heart, ShoppingBag, Menu, X, ChevronRight, ChevronLeft, ChevronDown, Star, Truck, ShieldCheck, BadgeCheck,
   Wallet, Headphones, Minus, Plus, Trash2, Eye, Mail, Phone, MapPin, SlidersHorizontal, Check,
   Package, ZoomIn, RotateCcw, LogOut, LayoutDashboard, Tags, ClipboardList, Users, Settings, BarChart3, Image as ImageIcon,
-  MessageSquareQuote, Printer, AlertTriangle, ExternalLink, Pencil, Upload, ArrowUp, ArrowDown, Newspaper,
+  MessageSquareQuote, Printer, AlertTriangle, ExternalLink, Pencil, Upload, ArrowUp, ArrowDown, Newspaper, Globe, Rss,
 } from "lucide-react";
 
 export function WhatsAppIcon({ className = "size-6" }: { className?: string }) {
@@ -41,6 +41,41 @@ export function TiktokIcon({ className = "size-5" }: P) {
   return (
     <svg viewBox="0 0 24 24" className={className} fill="currentColor" aria-hidden="true">
       <path d="M16.6 3c.3 2.1 1.5 3.6 3.6 3.9v3a7 7 0 0 1-3.6-1.1v6.3a5.9 5.9 0 1 1-5.9-5.9c.3 0 .6 0 .9.1v3.1a2.8 2.8 0 1 0 2 2.7V3h3Z" />
+    </svg>
+  );
+}
+export function PinterestIcon({ className = "size-5" }: P) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.5 2 3.7 5.97 3.7 9.28c0 2 .76 3.79 2.39 4.45.27.11.5 0 .58-.29l.24-.92c.08-.29.05-.4-.17-.65-.47-.55-.77-1.27-.77-2.28 0-2.94 2.2-5.57 5.73-5.57 3.12 0 4.84 1.91 4.84 4.46 0 3.35-1.48 6.18-3.69 6.18-1.22 0-2.13-1-1.84-2.25.35-1.47 1.03-3.06 1.03-4.13 0-.95-.51-1.74-1.57-1.74-1.25 0-2.25 1.29-2.25 3.02 0 1.1.37 1.85.37 1.85l-1.5 6.35c-.44 1.88-.07 4.19-.03 4.42.02.14.2.17.28.07.12-.15 1.6-1.98 2.1-3.81l.82-3.18c.4.77 1.59 1.45 2.84 1.45 3.74 0 6.28-3.41 6.28-7.97C20.38 5.36 17.46 2 12.04 2Z" />
+    </svg>
+  );
+}
+export function XIcon({ className = "size-5" }: P) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} fill="currentColor" aria-hidden="true">
+      <path d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.33l4.37 5.77L17.75 3Zm-1.08 16.18h1.7L7.4 4.73H5.58l11.09 14.45Z" />
+    </svg>
+  );
+}
+export function ThreadsIcon({ className = "size-5" }: P) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" aria-hidden="true">
+      <path d="M17.5 8.5C16.6 5.4 14.5 4 12.1 4 7.9 4 5.5 7 5.5 12s2.4 8 6.6 8c3.3 0 5.9-1.9 5.9-4.7 0-2.6-2.2-4-5.2-4-2.2 0-3.6 1-3.6 2.5 0 1.3 1.1 2.2 2.6 2.2 2.6 0 3.8-2.1 3.8-5.7" />
+    </svg>
+  );
+}
+export function LinkedinIcon({ className = "size-5" }: P) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} fill="currentColor" aria-hidden="true">
+      <path d="M6.94 8.5H3.56V20h3.38V8.5ZM5.25 3a1.96 1.96 0 1 0 0 3.92 1.96 1.96 0 0 0 0-3.92ZM20.44 13.4c0-3.1-1.65-4.54-3.86-4.54-1.78 0-2.58.98-3.02 1.67V8.5h-3.38c.04.95 0 11.5 0 11.5h3.38v-6.42c0-.34.02-.69.13-.93.27-.69.89-1.4 1.93-1.4 1.36 0 1.9 1.04 1.9 2.56V20h3.38l-.46-6.6Z" />
+    </svg>
+  );
+}
+export function SnapchatIcon({ className = "size-5" }: P) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round" aria-hidden="true">
+      <path d="M12 3.5c2.9 0 4.8 2.1 4.8 4.9v2.2l1.7-.5c.6 0 .9.6.4 1-.6.4-1.6.7-2 1 .6 1.8 2 3.2 3.6 3.6-.2.7-1.3 1-2.4 1.2l-.3 1.2c-1-.1-2-.2-2.8.3-.9.5-1.7 1.6-3 1.6s-2.1-1.1-3-1.6c-.8-.5-1.8-.4-2.8-.3l-.3-1.2c-1.1-.2-2.2-.5-2.4-1.2 1.6-.4 3-1.8 3.6-3.6-.4-.3-1.4-.6-2-1-.5-.4-.2-1 .4-1l1.7.5V8.4c0-2.8 1.9-4.9 4.8-4.9Z" />
     </svg>
   );
 }

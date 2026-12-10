@@ -10,6 +10,7 @@ import { syncProductDerived, recomputeRating } from "@/lib/catalog";
 import { restockOrder } from "@/lib/orders";
 import { ORDER_STATUSES, PAYMENT_STATUSES } from "@/lib/constants";
 import { fieldErrors } from "@/lib/validation";
+import { SOCIAL_PLATFORMS, MAX_SOCIAL_LINKS, type SocialLink } from "@/lib/social";
 
 export type AdminState = {
   ok?: boolean;
@@ -335,10 +336,30 @@ const settingsSchema = z.object({
     .optional()
     .transform((v) => v || null)
     .refine((v) => !v || /^\+?\d[\d\s-]{9,18}$/.test(v), "Enter the full WhatsApp number, e.g. 0300 1234567 or +92 300 1234567"),
-  facebookUrl: url,
-  instagramUrl: url,
-  tiktokUrl: url,
-  youtubeUrl: url,
+  whatsappGreeting: optStr(300),
+  socialLinks: z
+    .string()
+    .optional()
+    .transform((v, ctx) => {
+      try {
+        return v ? (JSON.parse(v) as unknown) : [];
+      } catch {
+        ctx.addIssue({ code: "custom", message: "Could not read the social links" });
+        return z.NEVER;
+      }
+    })
+    .pipe(
+      z
+        .array(
+          z.object({
+            platform: z.enum(SOCIAL_PLATFORMS.map((p) => p.id) as [SocialLink["platform"], ...SocialLink["platform"][]]),
+            url: z.string().trim().max(500),
+          }),
+        )
+        .transform((rows) => rows.filter((r) => r.url !== ""))
+        .refine((rows) => rows.every((r) => /^https?:\/\/[^\s]+\.[^\s]+/.test(r.url)), "Each social link must be a full link starting with https://")
+        .refine((rows) => rows.length <= MAX_SOCIAL_LINKS, `Up to ${MAX_SOCIAL_LINKS} social links`),
+    ),
   deliveryFee: money,
   freeDeliveryThreshold: optMoney,
   deliveryInfo: str(300),
@@ -362,6 +383,9 @@ const settingsSchema = z.object({
   termsText: str(10000),
   gaMeasurementId: optStr(30).refine((v) => !v || /^G-[A-Z0-9]{4,20}$/.test(v), "Format: G-XXXXXXX"),
   gscVerification: optStr(100),
+  bingVerification: optStr(100),
+  facebookDomainVerification: optStr(100),
+  pinterestVerification: optStr(100),
   metaPixelId: optStr(20).refine((v) => !v || /^\d{6,20}$/.test(v), "Digits only"),
 });
 
@@ -380,7 +404,10 @@ export async function saveSettings(_prev: AdminState, fd: FormData): Promise<Adm
     return { message: (e as Error).message };
   }
   const removeLogo = fd.get("removeLogo") === "on";
-  await db.setting.update({ where: { id: "store" }, data: { ...d, ...(logoUrl ? { logoUrl } : removeLogo ? { logoUrl: null } : {}) } });
+  // Keep the older single-platform columns in sync for code that still reads them.
+  const first = (platform: SocialLink["platform"]) => d.socialLinks.find((l) => l.platform === platform)?.url ?? null;
+  const legacySocial = { instagramUrl: first("instagram"), facebookUrl: first("facebook"), tiktokUrl: first("tiktok"), youtubeUrl: first("youtube") };
+  await db.setting.update({ where: { id: "store" }, data: { ...d, ...legacySocial, ...(logoUrl ? { logoUrl } : removeLogo ? { logoUrl: null } : {}) } });
   revalidatePath("/", "layout");
   return { ok: true, message: "Settings saved." };
 }

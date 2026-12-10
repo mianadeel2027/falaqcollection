@@ -4,6 +4,8 @@ import { getSettings, whatsappLink, type StoreSettings } from "@/lib/settings";
 import RichText from "@/components/store/RichText";
 import Breadcrumbs from "@/components/store/Breadcrumbs";
 import { Mail, Phone, MapPin, WhatsAppIcon } from "@/components/ui/icons";
+import SocialIcons from "@/components/store/SocialIcons";
+import { readSocialLinks } from "@/lib/social";
 
 const PAGES: Record<string, { title: string; field?: keyof StoreSettings; description: string }> = {
   about: { title: "About Falaq Collection", field: "aboutText", description: "The story behind Falaq Collection, a Pakistani online store for fashion and home textiles." },
@@ -44,6 +46,12 @@ export default async function InfoPage({ params }: Props) {
               {s.address && <li className="card flex items-center gap-3 p-5"><MapPin className="size-6 text-plum" /><span className="text-sm">{s.address}</span></li>}
             </ul>
             {!wa && !s.phone && !s.email && <p className="card p-5 text-muted">Contact details will be published here soon.</p>}
+            {readSocialLinks(s.socialLinks).length > 0 && (
+              <div>
+                <h2 className="mb-3 font-display text-2xl font-semibold text-plum">Follow us</h2>
+                <SocialIcons links={readSocialLinks(s.socialLinks)} linkClassName="grid size-11 place-items-center rounded-full border border-line text-plum transition-colors hover:border-plum hover:bg-plum hover:text-ivory" />
+              </div>
+            )}
           </div>
         ) : text ? (
           <RichText text={text} />

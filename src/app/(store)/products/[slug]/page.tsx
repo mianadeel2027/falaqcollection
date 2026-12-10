@@ -132,6 +132,11 @@ export default async function ProductPage({ params }: Props) {
             availability: p.stock > 0 ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
             itemCondition: "https://schema.org/NewCondition",
             seller: { "@type": "Organization", name: s.storeName },
+            shippingDetails: {
+              "@type": "OfferShippingDetails",
+              shippingRate: { "@type": "MonetaryAmount", value: s.freeDeliveryThreshold && price >= s.freeDeliveryThreshold ? 0 : s.deliveryFee, currency: "PKR" },
+              shippingDestination: { "@type": "DefinedRegion", addressCountry: "PK" },
+            },
           },
           ...(p.reviewCount > 0
             ? {

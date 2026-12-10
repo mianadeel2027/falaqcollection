@@ -1,4 +1,4 @@
-import { getSettings, onlineGatewayConfigured } from "@/lib/settings";
+import { getSettings, onlineGatewayConfigured, siteUrl } from "@/lib/settings";
 import SettingsForm from "@/components/admin/SettingsForm";
 import { PageHeader } from "@/components/admin/ui";
 
@@ -8,7 +8,7 @@ export default async function SettingsAdmin() {
   return (
     <>
       <PageHeader title="Settings" description="Store details, WhatsApp, delivery, payments, website content and analytics." />
-      <SettingsForm s={s} gatewayConfigured={onlineGatewayConfigured()} />
+      <SettingsForm s={s} gatewayConfigured={onlineGatewayConfigured()} siteUrl={siteUrl()} />
     </>
   );
 }

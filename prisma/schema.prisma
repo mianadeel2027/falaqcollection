@@ -268,6 +268,13 @@ model Setting {
   instagramUrl          String?
   tiktokUrl             String?
   youtubeUrl            String?
+  /// Ordered list of { platform, url } edited in admin settings. The four *Url columns above are kept in sync for older code.
+  socialLinks                Json    @default("[]")
+  bingVerification           String?
+  facebookDomainVerification String?
+  pinterestVerification      String?
+  /// Pre-filled first message when a customer opens WhatsApp chat from the site.
+  whatsappGreeting           String?
   deliveryFee           Int      @default(250)
   freeDeliveryThreshold Int?
   deliveryInfo          String   @default("Delivery in 3 to 5 working days across Pakistan.")
