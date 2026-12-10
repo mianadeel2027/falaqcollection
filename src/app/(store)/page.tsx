@@ -63,16 +63,20 @@ export default async function HomePage() {
   const shown = new Set([...curated, ...sale].map((p) => p.id));
   const fresh = [...newArrivals.filter((p) => !shown.has(p.id)), ...newArrivals.filter((p) => shown.has(p.id))].slice(0, Math.min(count, 8));
 
-  // Hero: admin banners when set, otherwise slides built from real category photos.
+  // Hero: admin slides when set, otherwise the designed default slides in public/hero.
   const withImg = categories.filter((c) => c.image);
-  const first = withImg[0];
-  const others = withImg.filter((c) => c.kind !== first?.kind);
-  const pick = [others[0], others[Math.floor(others.length / 2)]].filter((c, k, a) => c && a.indexOf(c) === k);
+  const linkFor = (re: RegExp) => {
+    const slugs = allCategories.filter((c) => re.test(c.slug)).map((c) => c.slug);
+    return slugs.length === 1 ? `/collections/${slugs[0]}` : slugs.length ? `/shop?category=${slugs.join(",")}` : null;
+  };
+  const homeLink = linkFor(/curtain|cushion/);
+  const towelLink = linkFor(/towel/);
   const slides: HeroSlide[] = heroBanners.length
     ? heroBanners.map((b, k) => ({ id: b.id, title: b.title, subtitle: b.subtitle, image: b.image ?? withImg[k % Math.max(withImg.length, 1)]?.image, ctaLabel: b.ctaLabel, ctaHref: b.ctaHref }))
     : [
-        { id: "tagline", eyebrow: "The new season edition", title: s.tagline, subtitle: "Discover timeless fashion & comfort", image: first?.image, ctaLabel: "Shop the collection", ctaHref: "/shop" },
-        ...pick.map((c) => ({ id: c!.id, eyebrow: "Falaq Collection", title: c!.name, subtitle: c!.description, image: c!.image, ctaLabel: "Shop now", ctaHref: `/collections/${c!.slug}` })),
+        { id: "tagline", eyebrow: "The new season edition", title: s.tagline, subtitle: "Discover timeless fashion & comfort", image: "/hero/hero-fashion.webp", ctaLabel: "Shop the collection", ctaHref: "/shop" },
+        ...(homeLink ? [{ id: "home", eyebrow: "Home & living", title: "Dress Your Home in Elegance", subtitle: "Curtains and cushions chosen with care", image: "/hero/hero-home.webp", ctaLabel: "Shop home", ctaHref: homeLink }] : []),
+        ...(towelLink ? [{ id: "towels", eyebrow: "Everyday comfort", title: "Soft Towels, Warm Welcomes", subtitle: "Plush cotton sets for the whole family", image: "/hero/hero-towels.webp", ctaLabel: "Shop towels", ctaHref: towelLink }] : []),
       ];
 
   // Promo: admin banner when set, otherwise a home-living highlight.
