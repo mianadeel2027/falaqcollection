@@ -3,16 +3,13 @@ import Logo from "./Logo";
 import NewsletterForm from "./NewsletterForm";
 import type { StoreSettings } from "@/lib/settings";
 import { whatsappLink } from "@/lib/settings";
-import { FacebookIcon, InstagramIcon, TiktokIcon, YoutubeIcon, WhatsAppIcon, Mail, Phone, MapPin } from "@/components/ui/icons";
+import { WhatsAppIcon, Mail, Phone, MapPin } from "@/components/ui/icons";
+import SocialIcons from "./SocialIcons";
+import { readSocialLinks } from "@/lib/social";
 
 export default function Footer({ s, categories }: { s: StoreSettings; categories: { name: string; slug: string }[] }) {
   const wa = whatsappLink(s, "Assalam o Alaikum! I have a question about Falaq Collection.");
-  const socials = [
-    { href: s.facebookUrl, label: "Facebook", Icon: FacebookIcon },
-    { href: s.instagramUrl, label: "Instagram", Icon: InstagramIcon },
-    { href: s.youtubeUrl, label: "YouTube", Icon: YoutubeIcon },
-    { href: s.tiktokUrl, label: "TikTok", Icon: TiktokIcon },
-  ].filter((x): x is typeof x & { href: string } => Boolean(x.href));
+  const socials = readSocialLinks(s.socialLinks);
   const heading = "mb-4 font-display text-xl font-semibold text-gold";
   const link = "text-sm text-ivory/80 transition-colors hover:text-gold";
 
@@ -75,17 +72,7 @@ export default function Footer({ s, categories }: { s: StoreSettings; categories
 
           <div className="col-span-2 sm:col-span-1">
             <h3 className={heading}>{socials.length ? "Follow Us" : "Get in Touch"}</h3>
-            {socials.length > 0 && (
-              <ul className="mb-5 flex gap-2" aria-label="Social media">
-                {socials.map(({ href, label, Icon }) => (
-                  <li key={label}>
-                    <a href={href} target="_blank" rel="noopener noreferrer" aria-label={label} className="grid size-10 place-items-center rounded-full border border-ivory/40 text-ivory transition-colors hover:border-gold hover:text-gold">
-                      <Icon />
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            )}
+            <SocialIcons links={socials} className="mb-5 flex flex-wrap gap-2" linkClassName="grid size-10 place-items-center rounded-full border border-ivory/40 text-ivory transition-colors hover:border-gold hover:text-gold" />
             <ul className="space-y-3 text-sm text-ivory/80">
               {wa && (
                 <li><a href={wa} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 hover:text-gold"><WhatsAppIcon className="size-4 text-gold" /> WhatsApp us</a></li>
