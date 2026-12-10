@@ -74,6 +74,7 @@ export function whatsappLink(s: Pick<StoreSettings, "whatsappNumber">, text: str
   return `https://wa.me/${n}?text=${encodeURIComponent(text)}`;
 }
 
+/** Public store address. Falls back to Netlify's primary site URL so the sitemap and canonical links never point at localhost. */
 export function siteUrl(): string {
-  return (process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000").replace(/\/$/, "");
+  return (process.env.NEXT_PUBLIC_SITE_URL || process.env.URL || "http://localhost:3000").replace(/\/$/, "");
 }

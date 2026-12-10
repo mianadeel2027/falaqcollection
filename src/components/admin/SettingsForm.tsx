@@ -2,6 +2,8 @@
 import { useActionState, startTransition } from "react";
 import { saveSettings, type AdminState } from "@/app/admin/actions";
 import type { StoreSettings } from "@/lib/settings";
+import { readSocialLinks } from "@/lib/social";
+import SocialLinksEditor from "./SocialLinksEditor";
 
 type S = Omit<StoreSettings, "updatedAt">;
 
@@ -15,7 +17,7 @@ function Section({ title, children, desc }: { title: string; desc?: string; chil
 }
 
 
-export default function SettingsForm({ s, gatewayConfigured }: { s: S; gatewayConfigured: boolean }) {
+export default function SettingsForm({ s, gatewayConfigured, siteUrl }: { s: S; gatewayConfigured: boolean; siteUrl: string }) {
   const [state, action, pending] = useActionState<AdminState, FormData>(saveSettings, {});
   const e = state.errors ?? {};
   const T = ({ name, label, hint, type = "text", placeholder }: { name: keyof S; label: string; hint?: string; type?: string; placeholder?: string }) => (
@@ -57,20 +59,16 @@ export default function SettingsForm({ s, gatewayConfigured }: { s: S; gatewayCo
 
       <Section title="Contact & WhatsApp" desc="Shown in the footer and contact page. The WhatsApp button appears on every page only when a number is set.">
         <div className="grid gap-4 sm:grid-cols-2">
-          {T({ name: "whatsappNumber", label: "WhatsApp business number", placeholder: "0300 1234567", hint: "Customers' messages go to this number." })}
+          {T({ name: "whatsappNumber", label: "WhatsApp business number", placeholder: "0300 1234567", hint: "Customers' messages go to this number. Leave empty to hide the WhatsApp chat button." })}
+          {T({ name: "whatsappGreeting", label: "WhatsApp first message", placeholder: "Assalam o Alaikum! I'd like some help with shopping at Falaq Collection.", hint: "Pre-filled when a customer taps the chat button. On product pages the product name and link are added." })}
           {T({ name: "phone", label: "Phone" })}
           {T({ name: "email", label: "Email", type: "email" })}
           {T({ name: "address", label: "Address" })}
         </div>
       </Section>
 
-      <Section title="Social media">
-        <div className="grid gap-4 sm:grid-cols-2">
-          {T({ name: "instagramUrl", label: "Instagram", placeholder: "https://www.instagram.com/…" })}
-          {T({ name: "facebookUrl", label: "Facebook", placeholder: "https://www.facebook.com/…" })}
-          {T({ name: "tiktokUrl", label: "TikTok", placeholder: "https://www.tiktok.com/@…" })}
-          {T({ name: "youtubeUrl", label: "YouTube", placeholder: "https://www.youtube.com/@…" })}
-        </div>
+      <Section title="Social media" desc="Add or remove any platform. Icons appear in this order on the website.">
+        <SocialLinksEditor initial={readSocialLinks(s.socialLinks)} error={e.socialLinks} />
       </Section>
 
       <Section title="Delivery">
@@ -107,11 +105,19 @@ export default function SettingsForm({ s, gatewayConfigured }: { s: S; gatewayCo
         {A({ name: "termsText", label: "Terms & conditions" })}
       </Section>
 
-      <Section title="Analytics & search" desc="Tracking loads only after an ID is entered here.">
+      <Section title="Analytics & search" desc="Tracking loads only after an ID is entered here. Verification codes are the content value of each site's HTML meta tag method.">
         <div className="grid gap-4 sm:grid-cols-3">
           {T({ name: "gaMeasurementId", label: "Google Analytics 4 ID", placeholder: "G-XXXXXXXXXX" })}
-          {T({ name: "gscVerification", label: "Search Console verification code", hint: "The content value of the HTML tag method." })}
-          {T({ name: "metaPixelId", label: "Meta Pixel ID", placeholder: "123456789012345" })}
+          {T({ name: "metaPixelId", label: "Meta (Facebook) Pixel ID", placeholder: "123456789012345" })}
+          {T({ name: "gscVerification", label: "Google Search Console code" })}
+          {T({ name: "bingVerification", label: "Bing Webmaster code", hint: "From the msvalidate.01 meta tag." })}
+          {T({ name: "facebookDomainVerification", label: "Facebook domain verification", hint: "From Meta Business Settings > Brand safety > Domains." })}
+          {T({ name: "pinterestVerification", label: "Pinterest verification code", hint: "From the p:domain_verify meta tag." })}
+        </div>
+        <div className="space-y-1 rounded-sm bg-ivory p-3 text-xs text-muted">
+          <p><span className="font-semibold text-charcoal">Sitemap</span> (submit in Google Search Console and Bing): <a href={`${siteUrl}/sitemap.xml`} target="_blank" rel="noopener noreferrer" className="underline">{siteUrl}/sitemap.xml</a></p>
+          <p><span className="font-semibold text-charcoal">Product feed</span> (for Google Merchant Center free listings and Facebook/Instagram Shop catalog): <a href={`${siteUrl}/feed.xml`} target="_blank" rel="noopener noreferrer" className="underline">{siteUrl}/feed.xml</a></p>
+          <p><span className="font-semibold text-charcoal">Robots</span>: <a href={`${siteUrl}/robots.txt`} target="_blank" rel="noopener noreferrer" className="underline">{siteUrl}/robots.txt</a></p>
         </div>
       </Section>
 
