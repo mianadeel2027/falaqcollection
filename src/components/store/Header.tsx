@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import Logo from "./Logo";
 import { useStore } from "./StoreProvider";
 import type { NavItem } from "@/lib/nav";
@@ -161,10 +162,18 @@ export default function Header({ nav, logoUrl }: { nav: NavItem[]; logoUrl: stri
         </div>
       )}
 
-      {menuOpen && (
+      {/* Portal to <body>: the header's backdrop-blur makes it the containing block for
+          position:fixed children, which squeezed the drawer into the 64px header. */}
+      {menuOpen && createPortal(
         <div className="fixed inset-0 z-50 lg:hidden" role="dialog" aria-modal="true" aria-label="Menu">
           <button type="button" className="absolute inset-0 bg-charcoal/40" aria-label="Close menu" onClick={() => setMenuOpen(false)} />
-          <div className="animate-fade-in absolute inset-y-0 left-0 flex w-[86%] max-w-sm flex-col bg-ivory shadow-soft">
+          <div
+            className="animate-fade-in absolute inset-y-0 left-0 flex w-[86%] max-w-sm flex-col bg-ivory shadow-soft"
+            // Close on any link tap, including links to the page already open (e.g. Home on the homepage)
+            onClick={(e) => {
+              if ((e.target as HTMLElement).closest("a")) setMenuOpen(false);
+            }}
+          >
             <div className="flex h-16 items-center justify-between border-b border-line px-4">
               <Logo className="h-9 w-auto" logoUrl={logoUrl} />
               <button type="button" className={iconBtn} aria-label="Close menu" onClick={() => setMenuOpen(false)}>
@@ -201,7 +210,8 @@ export default function Header({ nav, logoUrl }: { nav: NavItem[]; logoUrl: stri
               <Link href="/account" className="btn-outline">Track Order</Link>
             </div>
           </div>
-        </div>
+        </div>,
+        document.body,
       )}
     </header>
   );
